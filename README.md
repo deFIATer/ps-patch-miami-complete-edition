@@ -39,42 +39,42 @@ A single merged XML patch file (`PPSA38500.xml`) for **PS Patch System** that co
 - **Infinite Ammo** (`v1.0`) — Prevents ammo use when firing.
 - **Max Relationship** (`v1.0`) — Sets the relationship score to its maximum.
 - **Max Criminal Profile** (`v1.0`) — Sets your profile to Professional.
-- **Classic GTA Cheat Codes (Button Sequences)** (`v1.0`) — Adds **32 classic sequential 5-button cheat codes** (press buttons one after another in-game; dynamic `ArchetypeMap` lookup works across reboots):
+- **Classic GTA Cheat Codes (Button Sequences)** (`v2.0`) — Hold **Right D-pad + press R3** to arm cheat input (6-second window), then press a **3-button sequence** in order (32 cheats with dynamic `ArchetypeMap` lookup):
 
-| Category | Cheat | Button Sequence (press in order) |
+| Category | Cheat | Sequence (after `Right D-pad + R3`) |
 | --- | --- | --- |
-| Vehicles | **Spawn: Thrax (Super)** | `R1, X, X, Triangle, Up` |
-| Vehicles | **Spawn: Emerus (Super)** | `R1, X, X, Triangle, Right` |
-| Vehicles | **Spawn: Vitello (Super)** | `R1, X, X, Triangle, Down` |
-| Vehicles | **Spawn: Itali RSX (Sports)** | `R1, X, X, Circle, Up` |
-| Vehicles | **Spawn: Comet Retro (Sports)** | `R1, X, X, Circle, Right` |
-| Vehicles | **Spawn: Infernus '96 (Classic)** | `R1, X, X, Circle, Down` |
-| Vehicles | **Spawn: Gauntlet Hellfire** | `R1, X, X, Square, Up` |
-| Vehicles | **Spawn: Gauntlet Classic** | `R1, X, X, Square, Right` |
-| Vehicles | **Spawn: Vigero ZX (Muscle)** | `R1, X, X, Square, Down` |
-| Vehicles | **Spawn: SFB 1000 (Moto)** | `R1, X, X, L1, Up` |
-| Vehicles | **Spawn: Alvino V1 (Moto)** | `R1, X, X, L1, Right` |
-| Vehicles | **Spawn: Carbon RS (Moto)** | `R1, X, X, L1, Down` |
-| Vehicles | **Spawn: Sanchez (Off-Road)** | `R1, X, X, L1, Left` |
-| Vehicles | **Spawn: Cliffhanger (Off-Road)** | `R1, X, X, L1, Triangle` |
-| Vehicles | **Spawn: Manchez (Off-Road)** | `R1, X, X, L1, Circle` |
-| Vehicles | **Spawn: P-996 LAZER (Jet)** | `R1, X, X, R2, Up` |
-| Vehicles | **Spawn: Shamal (Jet)** | `R1, X, X, R2, Right` |
-| Vehicles | **Spawn: Nimbus (Jet)** | `R1, X, X, R2, Down` |
-| Vehicles | **Spawn: Mallard (Stunt Plane)** | `R1, X, X, R2, Left` |
-| Vehicles | **Spawn: Buzzard (Heli)** | `R1, X, X, L2, Up` |
-| Vehicles | **Spawn: Valkyrie (Heli)** | `R1, X, X, L2, Right` |
-| Vehicles | **Spawn: Volatus (Heli)** | `R1, X, X, L2, Down` |
-| Time | **Time: Morning (08:00)** | `L1, L1, Up, Up, Up` |
-| Time | **Time: Noon (12:00)** | `L1, L1, Up, Right, Right` |
-| Time | **Time: Sunset (19:00)** | `L1, L1, Up, Down, Down` |
-| Time | **Time: Midnight (00:00)** | `L1, L1, Up, Left, Left` |
-| Actions | **Repair Vehicle (Instant)** | `R1, R1, Circle, Triangle, Triangle` |
-| Actions | **Vehicle Auto-Repair (Toggle)** | `R1, R1, Circle, Square, Square` |
-| Actions | **Full Health & Repair** | `R1, R1, Circle, X, X` |
-| Actions | **Lower Wanted Level** | `R1, R1, Circle, Down, Down` |
-| Actions | **Raise Wanted Level** | `R1, R1, Circle, Up, Up` |
-| Actions | **Cycle Weather** | `R1, R1, Circle, Right, Right` |
+| Vehicles | **Spawn: Thrax (Super)** | `Triangle, Up, Up` |
+| Vehicles | **Spawn: Emerus (Super)** | `Triangle, Right, Right` |
+| Vehicles | **Spawn: Vitello (Super)** | `Triangle, Down, Down` |
+| Vehicles | **Spawn: Itali RSX (Sports)** | `Circle, Up, Up` |
+| Vehicles | **Spawn: Comet Retro (Sports)** | `Circle, Right, Right` |
+| Vehicles | **Spawn: Infernus '96 (Classic)** | `Circle, Down, Down` |
+| Vehicles | **Spawn: Gauntlet Hellfire** | `Square, Up, Up` |
+| Vehicles | **Spawn: Gauntlet Classic** | `Square, Right, Right` |
+| Vehicles | **Spawn: Vigero ZX (Muscle)** | `Square, Down, Down` |
+| Vehicles | **Spawn: SFB 1000 (Moto)** | `L1, Up, Up` |
+| Vehicles | **Spawn: Alvino V1 (Moto)** | `L1, Right, Right` |
+| Vehicles | **Spawn: Carbon RS (Moto)** | `L1, Down, Down` |
+| Vehicles | **Spawn: Sanchez (Off-Road)** | `L1, Left, Left` |
+| Vehicles | **Spawn: Cliffhanger (Off-Road)** | `L1, Triangle, Triangle` |
+| Vehicles | **Spawn: Manchez (Off-Road)** | `L1, Circle, Circle` |
+| Vehicles | **Spawn: P-996 LAZER (Jet)** | `R2, Up, Up` |
+| Vehicles | **Spawn: Shamal (Jet)** | `R2, Right, Right` |
+| Vehicles | **Spawn: Nimbus (Jet)** | `R2, Down, Down` |
+| Vehicles | **Spawn: Mallard (Stunt Plane)** | `R2, Left, Left` |
+| Vehicles | **Spawn: Buzzard (Heli)** | `L2, Up, Up` |
+| Vehicles | **Spawn: Valkyrie (Heli)** | `L2, Right, Right` |
+| Vehicles | **Spawn: Volatus (Heli)** | `L2, Down, Down` |
+| Time | **Time: Morning (08:00)** | `Up, Up, Up` |
+| Time | **Time: Noon (12:00)** | `Up, Right, Right` |
+| Time | **Time: Sunset (19:00)** | `Up, Down, Down` |
+| Time | **Time: Midnight (00:00)** | `Up, Left, Left` |
+| Actions | **Repair Vehicle (Instant)** | `R1, Triangle, Triangle` |
+| Actions | **Vehicle Auto-Repair (Toggle)** | `R1, Square, Square` |
+| Actions | **Full Health & Repair** | `R1, X, X` |
+| Actions | **Lower Wanted Level** | `R1, Down, Down` |
+| Actions | **Raise Wanted Level** | `R1, Up, Up` |
+| Actions | **Cycle Weather** | `R1, Right, Right` |
 
 ## Repository Structure
 
