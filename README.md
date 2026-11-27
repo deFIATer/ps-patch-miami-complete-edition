@@ -6,7 +6,7 @@ A single merged XML patch file (`PPSA38500.xml`) for **PS Patch System** that co
 - **Target ELF:** `eboot.bin`
 - **App Version:** `01.002.001` & `mask` (version-agnostic pattern patches)
 
-## Included Patches (17 total)
+## Included Patches (18 total)
 
 ### By @Criminal (`01.002.001`)
 - **60 FPS** (`v1.0`) — Requires a 120 Hz display and 120 Hz forced on in the PS Patch System/Manager settings menu.
@@ -14,6 +14,7 @@ A single merged XML patch file (`PPSA38500.xml`) for **PS Patch System** that co
 
 ### By [ZiZc3](https://github.com/ZiZc3/VI-Patch/) (`01.002.001`)
 - **No Vignette** (`v1.0`) — Removes the dark corners when driving fast or aiming.
+- **No depth of field** (`v1.0`) — Turns off the depth of field blur, so the background stays sharp.
 - **Skip intro logos** (`v1.0`) — Skips the Rockstar logo movie at startup.
 - **Weather fix** (`v1.0`) — Fixes weather getting stuck on sunny days in `01.002.001` (restores rain, storms, fog, and seasons).
 - **No clothing** (`v1.0`) — Hold D-pad Down + press R3 to toggle clothes off/on.
@@ -33,7 +34,7 @@ A single merged XML patch file (`PPSA38500.xml`) for **PS Patch System** that co
 
 ## Repository Structure
 
-- `PPSA38500.xml` — Complete merged patch file with all 17 patches.
+- `PPSA38500.xml` — Complete merged patch file with all 18 patches.
 - `Criminal/Criminal_PPS.xml` — Original patches by @Criminal.
 - `ZiZc3/ZiZc3_PPS.xml` — Original patches by ZiZc3.
 - `emporeoo/emporeoo_PPS.xml` — Original patches by emporeoo.
