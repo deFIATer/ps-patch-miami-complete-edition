@@ -1,4 +1,4 @@
-# ps-patch-miami-complete-edition (`v2.1`)
+# ps-patch-miami-complete-edition (`v2.2`)
 
 <p align="center">
   <strong>Complete merged XML patch pack for Grand Theft Auto VI (PS5) &mdash; PS Patch System</strong><br>
@@ -16,7 +16,7 @@
 
 ### 📦 Installation (PS Patch System)
 
-1. Download **`PPSA38500.xml`** from the [v2.1 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.1) (or root of this repo).
+1. Download **`PPSA38500.xml`** from the [v2.2 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.2) (or root of this repo).
 2. Transfer it to your PS5 via FTP or USB file manager to:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
@@ -44,7 +44,7 @@
 
 ---
 
-#### Classic GTA Cheat Codes (`v2.1`) — 3-Button Sequences
+#### Classic GTA Cheat Codes (`v2.2`) — 3-Button Sequences
 
 **How to enter a cheat code:**
 1. **Arm cheat input:** Hold <kbd>➡️ D-pad Right</kbd> + press <kbd>R3</kbd> *(opens a ~6-second input window)*.
@@ -108,7 +108,7 @@
 ##### ⚡ Player, Vehicle & World Actions — <kbd>R1</kbd> + 2 clicks
 | Action | Step 1 (Arm) | Step 2 (Click in order) |
 | --- | --- | --- |
-| **Repair Vehicle (Instant)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>△</kbd> → <kbd>△</kbd> |
+| **Repair Vehicle (Instant)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>○</kbd> → <kbd>○</kbd> |
 | **Vehicle Auto-Repair (Toggle ON/OFF)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>□</kbd> → <kbd>□</kbd> |
 | **Full Health & Repair** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>✕</kbd> → <kbd>✕</kbd> |
 | **Lower Wanted Level** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
@@ -122,7 +122,7 @@
 - **By @Criminal (`01.002.001`):** `60 FPS`, `PS5 Pro uses PS5 preset`
 - **By [ZiZc3](https://github.com/ZiZc3/VI-Patch/) (`01.002.001`):** `No Vignette`, `No depth of field`, `Skip intro logos`, `Weather fix`, `No clothing`, `Mandy replaces Lucia`
 - **By [emporeoo](https://github.com/emporeoo/miami) (`mask`):** `60 FPS Unlock`, `1080p / 900p / 720p Internal Resolution`, `First Person Toggle (Triangle + Circle)`, `Low Screen-Space Shadow Samples`, `Reduced Moving Traffic (75% Multiplier)`, `Disable Vignette`, `Low Local Shadows`, `Low Volumetric Lighting`
-- **By deFIATer / GTA6-PS5-Web-Trainer (`01.002.001`):** `No clothing (Nearby NPCs)` (`v2.0`), `Unlimited Health`, `Unlimited Stamina`, `Infinite Ammo`, `Max Relationship`, `Max Criminal Profile`, `Classic GTA Cheat Codes (Button Sequences)` (`v2.1`)
+- **By deFIATer / GTA6-PS5-Web-Trainer (`01.002.001`):** `No clothing (Nearby NPCs)` (`v2.0`), `Unlimited Health`, `Unlimited Stamina`, `Infinite Ammo`, `Max Relationship`, `Max Criminal Profile`, `Classic GTA Cheat Codes (Button Sequences)` (`v2.2`)
 
 ### 📁 Repository Structure
 - `PPSA38500.xml` — Complete merged XML file with all 25 patches.
@@ -142,7 +142,7 @@
 
 ### 📦 Instalacja (PS Patch System)
 
-1. Pobierz plik **`PPSA38500.xml`** z [wydania v2.1](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.1) (lub głównego katalogu repozytorium).
+1. Pobierz plik **`PPSA38500.xml`** z [wydania v2.2](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.2) (lub głównego katalogu repozytorium).
 2. Skopiuj go na PS5 (przez FTP lub USB) do ścieżki:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
@@ -170,7 +170,7 @@
 
 ---
 
-#### Klasyczne kody GTA (`v2.1`) — sekwencje 3 guzików
+#### Klasyczne kody GTA (`v2.2`) — sekwencje 3 guzików
 
 **Jak wpisać kod w grze:**
 1. **Uzbrój wpisywanie kodu:** Przytrzymaj <kbd>➡️ D-pad Prawo</kbd> + wciśnij <kbd>R3</kbd> *(otwiera okno na ~6 sekund)*.
@@ -234,7 +234,7 @@
 ##### ⚡ Akcje gracza, pojazdu i świata — <kbd>R1</kbd> + 2 kliknięcia
 | Akcja | Krok 1 (Uzbrój) | Krok 2 (Kliknij po kolei) |
 | --- | --- | --- |
-| **Napraw pojazd (natychmiast)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>△</kbd> → <kbd>△</kbd> |
+| **Napraw pojazd (natychmiast)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>○</kbd> → <kbd>○</kbd> |
 | **Auto-naprawa pojazdu (WŁ / WYŁ)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>□</kbd> → <kbd>□</kbd> |
 | **Pełne zdrowie + naprawa** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>✕</kbd> → <kbd>✕</kbd> |
 | **Zmniejsz poziom policji** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
@@ -248,4 +248,4 @@
 - **@Criminal (`01.002.001`):** `60 FPS`, `PS5 Pro uses PS5 preset`
 - **[ZiZc3](https://github.com/ZiZc3/VI-Patch/) (`01.002.001`):** `No Vignette`, `No depth of field`, `Skip intro logos`, `Weather fix`, `No clothing`, `Mandy replaces Lucia`
 - **[emporeoo](https://github.com/emporeoo/miami) (`mask`):** `60 FPS Unlock`, `1080p / 900p / 720p Internal Resolution`, `First Person Toggle (Triangle + Circle)`, `Low Screen-Space Shadow Samples`, `Reduced Moving Traffic (75% Multiplier)`, `Disable Vignette`, `Low Local Shadows`, `Low Volumetric Lighting`
-- **deFIATer / GTA6-PS5-Web-Trainer (`01.002.001`):** `No clothing (Nearby NPCs)` (`v2.0`), `Unlimited Health`, `Unlimited Stamina`, `Infinite Ammo`, `Max Relationship`, `Max Criminal Profile`, `Classic GTA Cheat Codes (Button Sequences)` (`v2.1`)
+- **deFIATer / GTA6-PS5-Web-Trainer (`01.002.001`):** `No clothing (Nearby NPCs)` (`v2.0`), `Unlimited Health`, `Unlimited Stamina`, `Infinite Ammo`, `Max Relationship`, `Max Criminal Profile`, `Classic GTA Cheat Codes (Button Sequences)` (`v2.2`)
