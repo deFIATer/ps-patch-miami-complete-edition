@@ -1,103 +1,251 @@
-# ps-patch-miami-complete-edition
+# ps-patch-miami-complete-edition (`v2.1`)
 
-A single merged XML patch file (`PPSA38500.xml`) for **PS Patch System** that combines community patches for **Grand Theft Auto VI (GTA 6)** into one convenient file.
+<p align="center">
+  <strong>Complete merged XML patch pack for Grand Theft Auto VI (PS5) &mdash; PS Patch System</strong><br>
+  <a href="#-english">🇬🇧 English</a> &nbsp;&middot;&nbsp; <a href="#-polski">🇵🇱 Polski</a>
+</p>
 
 - **Supported Title IDs:** `PPSA01547`, `PPSA29660`, `PPSA38500`
 - **Target ELF:** `eboot.bin`
-- **App Version:** `01.002.001` & `mask` (version-agnostic pattern patches)
+- **App Version:** `01.002.001` & `mask`
+- **Total Patches:** **25** (zero byte conflicts verified)
 
-## Included Patches (25 total)
+---
 
-### By @Criminal (`01.002.001`)
-- **60 FPS** (`v1.0`) — Requires a 120 Hz display and 120 Hz forced on in the PS Patch System/Manager settings menu.
-- **PS5 Pro uses PS5 preset** (`v2.0`) — Improves FPS for PS5 Pro users.
+## 🇬🇧 English
 
-### By [ZiZc3](https://github.com/ZiZc3/VI-Patch/) (`01.002.001`)
-- **No Vignette** (`v1.0`) — Removes the dark corners when driving fast or aiming.
-- **No depth of field** (`v1.0`) — Turns off the depth of field blur, so the background stays sharp.
-- **Skip intro logos** (`v1.0`) — Skips the Rockstar logo movie at startup.
-- **Weather fix** (`v1.0`) — Fixes weather getting stuck on sunny days in `01.002.001` (restores rain, storms, fog, and seasons).
-- **No clothing** (`v1.0`) — Hold D-pad Down + press R3 to toggle clothes off/on.
-- **No clothing (Nearby NPCs)** (`v2.0`, *by deFIATer / ZiZc3*) — Hold D-pad Left + press R3 to toggle clothes off/on for nearby NPCs (within 25m using true world coordinates, up to 16 NPCs). Works standalone and alongside `No clothing`.
-- **Mandy replaces Lucia** (`v1.0`) — Play as Mandy instead of Lucia, with her own face and default outfit (works with new games and loaded saves).
+### 📦 Installation (PS Patch System)
 
-### By [emporeoo](https://github.com/emporeoo/miami) (`mask`)
-- **60 FPS Unlock** (`v1.0`) — Experimental. Targets 60 FPS (16.67 ms min timestep).
-- **1080p Internal Resolution** (`v1.0`) — 1920x1080 internal at 4K output.
-- **900p Internal Resolution** (`v1.0`) — 1600x900 internal at 4K output.
-- **720p Internal Resolution** (`v1.0`) — 1280x720 internal at 4K output.
-- **First Person Toggle (Triangle + Circle)** (`v1.1`) — Experimental. Press Triangle + Circle in-game to toggle first/third person (keep Touchpad bound to Map).
-- **Low Screen-Space Shadow Samples** (`v1.0`) — Experimental. Forces minimum screen-space shadow samples.
-- **Reduced Moving Traffic (75% Multiplier)** (`v1.0`) — Experimental. Reduces moving traffic to 75% (parked cars unchanged).
-- **Disable Vignette** (`v1.0`) — Removes dark screen edges by zeroing vignette intensity.
-- **Low Local Shadows** (`v1.0`) — Experimental. Forces lowest local-shadow quality tier.
-- **Low Volumetric Lighting** (`v1.0`) — Experimental. Forces lowest volumetric-lighting preset.
+1. Download **`PPSA38500.xml`** from the [v2.1 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.1) (or root of this repo).
+2. Transfer it to your PS5 via FTP or USB file manager to:
+   ```text
+   /data/user/patches/xml_prospero/PPSA38500.xml
+   ```
+3. Open **PS Patch System**, select **`PPSA38500`**, and enable the patches you want.
+4. Launch **Grand Theft Auto VI**.
 
-### By deFIATer / GTA6-PS5-Web-Trainer (`01.002.001`)
-- **Unlimited Health** (`v1.0`) — Prevents nonlethal health loss.
-- **Unlimited Stamina** (`v1.0`) — Prevents stamina drain.
-- **Infinite Ammo** (`v1.0`) — Prevents ammo use when firing.
-- **Max Relationship** (`v1.0`) — Sets the relationship score to its maximum.
-- **Max Criminal Profile** (`v1.0`) — Sets your profile to Professional.
-- **Classic GTA Cheat Codes (Button Sequences)** (`v2.1`) — Hold **Right D-pad + press R3** to arm cheat input (6-second window), then press a **3-button sequence** in order (32 cheats with dynamic `ArchetypeMap` lookup):
-
-| Category | Cheat | Sequence (after `Right D-pad + R3`) |
-| --- | --- | --- |
-| Vehicles | **Spawn: Thrax (Super)** | `Triangle, Up, Up` |
-| Vehicles | **Spawn: Emerus (Super)** | `Triangle, Right, Right` |
-| Vehicles | **Spawn: Vitello (Super)** | `Triangle, Down, Down` |
-| Vehicles | **Spawn: Itali RSX (Sports)** | `Circle, Up, Up` |
-| Vehicles | **Spawn: Comet Retro (Sports)** | `Circle, Right, Right` |
-| Vehicles | **Spawn: Infernus '96 (Classic)** | `Circle, Down, Down` |
-| Vehicles | **Spawn: Gauntlet Hellfire** | `Square, Up, Up` |
-| Vehicles | **Spawn: Gauntlet Classic** | `Square, Right, Right` |
-| Vehicles | **Spawn: Vigero ZX (Muscle)** | `Square, Down, Down` |
-| Vehicles | **Spawn: SFB 1000 (Moto)** | `L1, Up, Up` |
-| Vehicles | **Spawn: Alvino V1 (Moto)** | `L1, Right, Right` |
-| Vehicles | **Spawn: Carbon RS (Moto)** | `L1, Down, Down` |
-| Vehicles | **Spawn: Sanchez (Off-Road)** | `L1, Left, Left` |
-| Vehicles | **Spawn: Cliffhanger (Off-Road)** | `L1, Triangle, Triangle` |
-| Vehicles | **Spawn: Manchez (Off-Road)** | `L1, Circle, Circle` |
-| Vehicles | **Spawn: P-996 LAZER (Jet)** | `R2, Up, Up` |
-| Vehicles | **Spawn: Shamal (Jet)** | `R2, Right, Right` |
-| Vehicles | **Spawn: Nimbus (Jet)** | `R2, Down, Down` |
-| Vehicles | **Spawn: Mallard (Stunt Plane)** | `R2, Left, Left` |
-| Vehicles | **Spawn: Buzzard (Heli)** | `L2, Up, Up` |
-| Vehicles | **Spawn: Valkyrie (Heli)** | `L2, Right, Right` |
-| Vehicles | **Spawn: Volatus (Heli)** | `L2, Down, Down` |
-| Time | **Time: Morning (08:00)** | `Up, Up, Up` |
-| Time | **Time: Noon (12:00)** | `Up, Right, Right` |
-| Time | **Time: Sunset (19:00)** | `Up, Down, Down` |
-| Time | **Time: Midnight (00:00)** | `Up, Left, Left` |
-| Actions | **Repair Vehicle (Instant)** | `R1, Triangle, Triangle` |
-| Actions | **Vehicle Auto-Repair (Toggle)** | `R1, Square, Square` |
-| Actions | **Full Health & Repair** | `R1, X, X` |
-| Actions | **Lower Wanted Level** | `R1, Down, Down` |
-| Actions | **Raise Wanted Level** | `R1, Up, Up` |
-| Actions | **Cycle Weather** | `R1, Right, Right` |
-
-## Repository Structure
-
-- `PPSA38500.xml` — Complete merged patch file with all 25 patches.
-- `Criminal/Criminal_PPS.xml` — Original patches by @Criminal.
-- `ZiZc3/ZiZc3_PPS.xml` — Original patches by ZiZc3.
-- `emporeoo/emporeoo_PPS.xml` — Original patches by emporeoo.
-
-## Usage
-
-1. Download `PPSA38500.xml` from the root of this repository.
-2. Place it in your **PS Patch System** patches directory.
-3. Enable only the patches you want in the patch manager.
-
-> **Note on conflicting patches:** Do **not** enable conflicting patches at the same time:
+> [!WARNING]
+> **Avoid enabling conflicting patches at the same time:**
 > - Choose **only one** 60 FPS patch (`60 FPS` *or* `60 FPS Unlock`).
 > - Choose **only one** vignette patch (`No Vignette` *or* `Disable Vignette`).
 > - Choose **only one** internal resolution preset (`1080p`, `900p`, *or* `720p`).
 
-## Credits
+---
 
-All credit for creating the individual patches goes to their respective authors:
+### 🎮 Button Combos & Cheat Codes Guide (DualSense PS5)
 
+#### Quick Toggle Combos (Hold + Press)
+
+| Feature | DualSense Combo | What it does |
+| --- | --- | --- |
+| **No clothing (Player)** | Hold <kbd>⬇️ D-pad Down</kbd> + <kbd>R3</kbd> | Toggles clothes **OFF / BACK ON** for Jason / Lucia |
+| **No clothing (Nearby NPCs)** `v2.0` | Hold <kbd>⬅️ D-pad Left</kbd> + <kbd>R3</kbd> | Toggles clothes **OFF / BACK ON** for nearby NPCs (within 25 m, up to 16 NPCs) |
+| **First Person Toggle** | <kbd>△</kbd> + <kbd>○</kbd> | Toggles first-person / third-person camera *(keep Touchpad bound to Map)* |
+
+---
+
+#### Classic GTA Cheat Codes (`v2.1`) — 3-Button Sequences
+
+**How to enter a cheat code:**
+1. **Arm cheat input:** Hold <kbd>➡️ D-pad Right</kbd> + press <kbd>R3</kbd> *(opens a ~6-second input window)*.
+2. **Release** both buttons, then press the **3 buttons in order** from the tables below.
+3. The cheat activates immediately and cheat input automatically disarms *(invalid codes safely do nothing)*.
+
+##### 🏎️ Supercars — <kbd>△</kbd> + 2 clicks
+| Vehicle | Step 1 (Arm) | Step 2 (Click in order) |
+| --- | --- | --- |
+| **Thrax** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>△</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Emerus** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>△</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Vitello** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>△</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+
+##### 🚗 Sports & Classic — <kbd>○</kbd> + 2 clicks
+| Vehicle | Step 1 (Arm) | Step 2 (Click in order) |
+| --- | --- | --- |
+| **Itali RSX** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>○</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Comet Retro** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>○</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Infernus '96** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>○</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+
+##### 💪 Muscle Cars — <kbd>□</kbd> + 2 clicks
+| Vehicle | Step 1 (Arm) | Step 2 (Click in order) |
+| --- | --- | --- |
+| **Gauntlet Hellfire** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>□</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Gauntlet Classic** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>□</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Vigero ZX** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>□</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+
+##### 🏍️ Motorcycles — <kbd>L1</kbd> + 2 clicks
+| Vehicle | Step 1 (Arm) | Step 2 (Click in order) |
+| --- | --- | --- |
+| **SFB 1000** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Alvino V1** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Carbon RS** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+| **Sanchez (Off-Road)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>⬅️</kbd> → <kbd>⬅️</kbd> |
+| **Cliffhanger (Off-Road)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>△</kbd> → <kbd>△</kbd> |
+| **Manchez (Off-Road)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>○</kbd> → <kbd>○</kbd> |
+
+##### ✈️ Planes & Jets — <kbd>R2</kbd> + 2 clicks
+| Vehicle | Step 1 (Arm) | Step 2 (Click in order) |
+| --- | --- | --- |
+| **P-996 LAZER (Jet)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R2</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Shamal (Jet)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R2</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Nimbus (Jet)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R2</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+| **Mallard (Stunt Plane)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R2</kbd> → <kbd>⬅️</kbd> → <kbd>⬅️</kbd> |
+
+##### 🚁 Helicopters — <kbd>L2</kbd> + 2 clicks
+| Vehicle | Step 1 (Arm) | Step 2 (Click in order) |
+| --- | --- | --- |
+| **Buzzard** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L2</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Valkyrie** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L2</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Volatus** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L2</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+
+##### 🕒 Time of Day — <kbd>⬆️</kbd> + 2 clicks
+| Time | Step 1 (Arm) | Step 2 (Click in order) |
+| --- | --- | --- |
+| **Morning (08:00)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>⬆️</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Noon (12:00)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>⬆️</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Sunset (19:00)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>⬆️</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+| **Midnight (00:00)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>⬆️</kbd> → <kbd>⬅️</kbd> → <kbd>⬅️</kbd> |
+
+##### ⚡ Player, Vehicle & World Actions — <kbd>R1</kbd> + 2 clicks
+| Action | Step 1 (Arm) | Step 2 (Click in order) |
+| --- | --- | --- |
+| **Repair Vehicle (Instant)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>△</kbd> → <kbd>△</kbd> |
+| **Vehicle Auto-Repair (Toggle ON/OFF)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>□</kbd> → <kbd>□</kbd> |
+| **Full Health & Repair** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>✕</kbd> → <kbd>✕</kbd> |
+| **Lower Wanted Level** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+| **Raise Wanted Level** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Cycle Weather** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+
+---
+
+### 📋 All Included Patches (25 total)
+
+- **By @Criminal (`01.002.001`):** `60 FPS`, `PS5 Pro uses PS5 preset`
+- **By [ZiZc3](https://github.com/ZiZc3/VI-Patch/) (`01.002.001`):** `No Vignette`, `No depth of field`, `Skip intro logos`, `Weather fix`, `No clothing`, `Mandy replaces Lucia`
+- **By [emporeoo](https://github.com/emporeoo/miami) (`mask`):** `60 FPS Unlock`, `1080p / 900p / 720p Internal Resolution`, `First Person Toggle (Triangle + Circle)`, `Low Screen-Space Shadow Samples`, `Reduced Moving Traffic (75% Multiplier)`, `Disable Vignette`, `Low Local Shadows`, `Low Volumetric Lighting`
+- **By deFIATer / GTA6-PS5-Web-Trainer (`01.002.001`):** `No clothing (Nearby NPCs)` (`v2.0`), `Unlimited Health`, `Unlimited Stamina`, `Infinite Ammo`, `Max Relationship`, `Max Criminal Profile`, `Classic GTA Cheat Codes (Button Sequences)` (`v2.1`)
+
+### 📁 Repository Structure
+- `PPSA38500.xml` — Complete merged XML file with all 25 patches.
+- `Criminal/Criminal_PPS.xml` — Original patches by @Criminal.
+- `ZiZc3/ZiZc3_PPS.xml` — Original patches by ZiZc3 (`v1.1`).
+- `emporeoo/emporeoo_PPS.xml` — Original patches by emporeoo.
+
+### 🙏 Credits
 - **ZiZc3** — https://github.com/ZiZc3/VI-Patch/
 - **@Criminal**
 - **emporeoo** — https://github.com/emporeoo/miami
+- **illusionyy** — [ps-patch-system](https://github.com/illusionyy/ps-patch-system)
+
+---
+
+## 🇵🇱 Polski
+
+### 📦 Instalacja (PS Patch System)
+
+1. Pobierz plik **`PPSA38500.xml`** z [wydania v2.1](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.1) (lub głównego katalogu repozytorium).
+2. Skopiuj go na PS5 (przez FTP lub USB) do ścieżki:
+   ```text
+   /data/user/patches/xml_prospero/PPSA38500.xml
+   ```
+3. Otwórz aplikację **PS Patch System**, wybierz **`PPSA38500`** i zaznacz wybrane patche.
+4. Uruchom **Grand Theft Auto VI**.
+
+> [!WARNING]
+> **Nie włączaj jednocześnie kolidujących patchy:**
+> - Wybierz **tylko jeden** patch 60 FPS (`60 FPS` *albo* `60 FPS Unlock`).
+> - Wybierz **tylko jeden** patch na winietę (`No Vignette` *albo* `Disable Vignette`).
+> - Wybierz **tylko jeden** preset rozdzielczości (`1080p`, `900p` *albo* `720p`).
+
+---
+
+### 🎮 Instrukcja kombinacji i kodów na padzie PS5 (DualSense)
+
+#### Szybkie przełączniki (Przytrzymaj + Wciśnij)
+
+| Funkcja | Kombinacja DualSense | Działanie |
+| --- | --- | --- |
+| **Bez ubrań (Gracz)** | Przytrzymaj <kbd>⬇️ D-pad Dół</kbd> + <kbd>R3</kbd> | Przełącza ubrania **WYŁ / WŁ** (Jason / Lucia) |
+| **Bez ubrań (Pobliscy NPC)** `v2.0` | Przytrzymaj <kbd>⬅️ D-pad Lewo</kbd> + <kbd>R3</kbd> | Przełącza ubrania **WYŁ / WŁ** dla pobliskich NPC (w promieniu 25 m, do 16 osób) |
+| **Widok z pierwszej osoby** | <kbd>△</kbd> + <kbd>○</kbd> | Przełącza kamerę FPP / TPP *(zostaw Touchpad przypisany do Mapy)* |
+
+---
+
+#### Klasyczne kody GTA (`v2.1`) — sekwencje 3 guzików
+
+**Jak wpisać kod w grze:**
+1. **Uzbrój wpisywanie kodu:** Przytrzymaj <kbd>➡️ D-pad Prawo</kbd> + wciśnij <kbd>R3</kbd> *(otwiera okno na ~6 sekund)*.
+2. **Puść** oba guziki, a następnie kliknij **3 guziki po kolei** z poniższych tabel.
+3. Kod natychmiast się wykona i tryb wpisywania sam się wyłączy *(błędny kod po prostu nic nie zrobi)*.
+
+##### 🏎️ Supersamochody — <kbd>△</kbd> + 2 kliknięcia
+| Pojazd | Krok 1 (Uzbrój) | Krok 2 (Kliknij po kolei) |
+| --- | --- | --- |
+| **Thrax** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>△</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Emerus** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>△</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Vitello** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>△</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+
+##### 🚗 Sportowe i klasyki — <kbd>○</kbd> + 2 kliknięcia
+| Pojazd | Krok 1 (Uzbrój) | Krok 2 (Kliknij po kolei) |
+| --- | --- | --- |
+| **Itali RSX** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>○</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Comet Retro** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>○</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Infernus '96** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>○</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+
+##### 💪 Samochody Muscle — <kbd>□</kbd> + 2 kliknięcia
+| Pojazd | Krok 1 (Uzbrój) | Krok 2 (Kliknij po kolei) |
+| --- | --- | --- |
+| **Gauntlet Hellfire** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>□</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Gauntlet Classic** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>□</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Vigero ZX** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>□</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+
+##### 🏍️ Motocykle — <kbd>L1</kbd> + 2 kliknięcia
+| Pojazd | Krok 1 (Uzbrój) | Krok 2 (Kliknij po kolei) |
+| --- | --- | --- |
+| **SFB 1000** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Alvino V1** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Carbon RS** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+| **Sanchez (Terenowy)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>⬅️</kbd> → <kbd>⬅️</kbd> |
+| **Cliffhanger (Terenowy)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>△</kbd> → <kbd>△</kbd> |
+| **Manchez (Terenowy)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L1</kbd> → <kbd>○</kbd> → <kbd>○</kbd> |
+
+##### ✈️ Samoloty i odrzutowce — <kbd>R2</kbd> + 2 kliknięcia
+| Pojazd | Krok 1 (Uzbrój) | Krok 2 (Kliknij po kolei) |
+| --- | --- | --- |
+| **P-996 LAZER (Myśliwiec)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R2</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Shamal (Odrzutowiec)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R2</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Nimbus (Odrzutowiec)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R2</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+| **Mallard (Akrobacyjny)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R2</kbd> → <kbd>⬅️</kbd> → <kbd>⬅️</kbd> |
+
+##### 🚁 Helikoptery — <kbd>L2</kbd> + 2 kliknięcia
+| Pojazd | Krok 1 (Uzbrój) | Krok 2 (Kliknij po kolei) |
+| --- | --- | --- |
+| **Buzzard** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L2</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Valkyrie** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L2</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Volatus** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>L2</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+
+##### 🕒 Pora dnia — <kbd>⬆️</kbd> + 2 kliknięcia
+| Pora dnia | Krok 1 (Uzbrój) | Krok 2 (Kliknij po kolei) |
+| --- | --- | --- |
+| **Rano (08:00)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>⬆️</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Południe (12:00)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>⬆️</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+| **Zachód słońca (19:00)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>⬆️</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+| **Północ (00:00)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>⬆️</kbd> → <kbd>⬅️</kbd> → <kbd>⬅️</kbd> |
+
+##### ⚡ Akcje gracza, pojazdu i świata — <kbd>R1</kbd> + 2 kliknięcia
+| Akcja | Krok 1 (Uzbrój) | Krok 2 (Kliknij po kolei) |
+| --- | --- | --- |
+| **Napraw pojazd (natychmiast)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>△</kbd> → <kbd>△</kbd> |
+| **Auto-naprawa pojazdu (WŁ / WYŁ)** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>□</kbd> → <kbd>□</kbd> |
+| **Pełne zdrowie + naprawa** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>✕</kbd> → <kbd>✕</kbd> |
+| **Zmniejsz poziom policji** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>⬇️</kbd> → <kbd>⬇️</kbd> |
+| **Zwiększ poziom policji** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>⬆️</kbd> → <kbd>⬆️</kbd> |
+| **Zmień pogodę** | <kbd>➡️</kbd> + <kbd>R3</kbd> | <kbd>R1</kbd> → <kbd>➡️</kbd> → <kbd>➡️</kbd> |
+
+---
+
+### 📋 Wszystkie zawarte patche (25 łącznie)
+
+- **@Criminal (`01.002.001`):** `60 FPS`, `PS5 Pro uses PS5 preset`
+- **[ZiZc3](https://github.com/ZiZc3/VI-Patch/) (`01.002.001`):** `No Vignette`, `No depth of field`, `Skip intro logos`, `Weather fix`, `No clothing`, `Mandy replaces Lucia`
+- **[emporeoo](https://github.com/emporeoo/miami) (`mask`):** `60 FPS Unlock`, `1080p / 900p / 720p Internal Resolution`, `First Person Toggle (Triangle + Circle)`, `Low Screen-Space Shadow Samples`, `Reduced Moving Traffic (75% Multiplier)`, `Disable Vignette`, `Low Local Shadows`, `Low Volumetric Lighting`
+- **deFIATer / GTA6-PS5-Web-Trainer (`01.002.001`):** `No clothing (Nearby NPCs)` (`v2.0`), `Unlimited Health`, `Unlimited Stamina`, `Infinite Ammo`, `Max Relationship`, `Max Criminal Profile`, `Classic GTA Cheat Codes (Button Sequences)` (`v2.1`)
