@@ -31,9 +31,16 @@ A single merged XML patch file (`PPSA38500.xml`) for **PS Patch System** that co
 - **Low Local Shadows** (`v1.0`) — Experimental. Forces lowest local-shadow quality tier.
 - **Low Volumetric Lighting** (`v1.0`) — Experimental. Forces lowest volumetric-lighting preset.
 
+## Repository Structure
+
+- `PPSA38500.xml` — Complete merged patch file with all 17 patches.
+- `Criminal/Criminal_PPS.xml` — Original patches by @Criminal.
+- `ZiZc3/ZiZc3_PPS.xml` — Original patches by ZiZc3.
+- `emporeoo/emporeoo_PPS.xml` — Original patches by emporeoo.
+
 ## Usage
 
-1. Download `PPSA38500.xml` from this repository.
+1. Download `PPSA38500.xml` from the root of this repository.
 2. Place it in your **PS Patch System** patches directory.
 3. Enable only the patches you want in the patch manager.
 
