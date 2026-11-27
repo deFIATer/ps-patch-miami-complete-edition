@@ -39,7 +39,7 @@ A single merged XML patch file (`PPSA38500.xml`) for **PS Patch System** that co
 - **Infinite Ammo** (`v1.0`) — Prevents ammo use when firing.
 - **Max Relationship** (`v1.0`) — Sets the relationship score to its maximum.
 - **Max Criminal Profile** (`v1.0`) — Sets your profile to Professional.
-- **Classic GTA Cheat Codes (Button Sequences)** (`v2.0`) — Hold **Right D-pad + press R3** to arm cheat input (6-second window), then press a **3-button sequence** in order (32 cheats with dynamic `ArchetypeMap` lookup):
+- **Classic GTA Cheat Codes (Button Sequences)** (`v2.1`) — Hold **Right D-pad + press R3** to arm cheat input (6-second window), then press a **3-button sequence** in order (32 cheats with dynamic `ArchetypeMap` lookup):
 
 | Category | Cheat | Sequence (after `Right D-pad + R3`) |
 | --- | --- | --- |
