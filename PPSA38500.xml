@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Credits:
+  - ZiZc3: https://github.com/ZiZc3/VI-Patch/
+  - @Criminal
+  - emporeoo: https://github.com/emporeoo/miami
+-->
+<Patch>
+  <TitleID>
+    <ID>PPSA01547</ID>
+    <ID>PPSA29660</ID>
+    <ID>PPSA38500</ID>
+  </TitleID>
+  <Metadata Title="Grand Theft Auto VI" Name="60 FPS" Note="Requires 120 HZ screen and 120 HZ forced on in settings menu of PS Patch System/Manager" Author="Criminal" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x04373ef3" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0afab4a0" Value="3ec3ae39" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="PS5 Pro uses PS5 preset" Note="Improves FPS for PS5 PRO users" Author="Criminal" PatchVer="2.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x004f3447" Value="8c37ba09" />
+      <Line Type="bytes" Address="0x004f348a" Value="4937ba09" />
+      <Line Type="bytes" Address="0x004f6e24" Value="affdb909" />
+      <Line Type="bytes" Address="0x004f6e73" Value="60fdb909" />
+      <Line Type="bytes" Address="0x004f7014" Value="bffbb909" />
+      <Line Type="bytes" Address="0x004f7055" Value="7efbb909" />
+      <Line Type="bytes" Address="0x004fb9c9" Value="0ab2b909" />
+      <Line Type="bytes" Address="0x00756285" Value="4e099409" />
+      <Line Type="bytes" Address="0x01471014" Value="c05bc208" />
+      <Line Type="bytes" Address="0x018960f2" Value="e10a8008" />
+      <Line Type="bytes" Address="0x018997a6" Value="2dd47f08" />
+      <Line Type="bytes" Address="0x02096653" Value="81050008" />
+      <Line Type="bytes" Address="0x02d93532" Value="a1363007" />
+      <Line Type="bytes" Address="0x02efc167" Value="6caa1907" />
+      <Line Type="bytes" Address="0x03909c44" Value="8fcf7806" />
+      <Line Type="bytes" Address="0x03c5824a" Value="89e94306" />
+      <Line Type="bytes" Address="0x03c5829e" Value="35e94306" />
+      <Line Type="bytes" Address="0x03c583dc" Value="f7e74306" />
+      <Line Type="bytes" Address="0x03ce6abd" Value="17013b06" />
+      <Line Type="bytes" Address="0x0420fb6b" Value="6870e805" />
+      <Line Type="bytes" Address="0x04371ee0" Value="f44cd205" />
+      <Line Type="bytes" Address="0x045c5882" Value="5213ad05" />
+      <Line Type="bytes" Address="0x048a46e3" Value="f1247f05" />
+      <Line Type="bytes" Address="0x0499bcad" Value="27af6f05" />
+      <Line Type="bytes" Address="0x0499d560" Value="74966f05" />
+      <Line Type="bytes" Address="0x066e5ef5" Value="de0c9b03" />
+      <Line Type="bytes" Address="0x066e5f8d" Value="460c9b03" />
+      <Line Type="bytes" Address="0x066e676a" Value="69049b03" />
+      <Line Type="bytes" Address="0x066e6c98" Value="3bff9a03" />
+      <Line Type="bytes" Address="0x067ef6b0" Value="23758a03" />
+      <Line Type="bytes" Address="0x0682b77c" Value="57b48603" />
+      <Line Type="bytes" Address="0x068b09cc" Value="07627e03" />
+      <Line Type="bytes" Address="0x068b1040" Value="935b7e03" />
+      <Line Type="bytes" Address="0x07356c17" Value="bcffd302" />
+      <Line Type="bytes" Address="0x08828de8" Value="ebdd8601" />
+      <Line Type="bytes" Address="0x08828e05" Value="cedd8601" />
+      <Line Type="bytes" Address="0x08828ec5" Value="0edd8601" />
+      <Line Type="bytes" Address="0x08828ee2" Value="f1dc8601" />
+      <Line Type="bytes" Address="0x0882a875" Value="5ec38601" />
+      <Line Type="bytes" Address="0x0882a892" Value="41c38601" />
+      <Line Type="bytes" Address="0x0882a956" Value="7dc28601" />
+      <Line Type="bytes" Address="0x0882a973" Value="60c28601" />
+      <Line Type="bytes" Address="0x0891ca7b" Value="58a17701" />
+      <Line Type="bytes" Address="0x08f6eab8" Value="1c811201" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="No Vignette" Note="Removes the dark corners when driving fast or aiming." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x00e724cd" Value="e93101000090" />
+      <Line Type="bytes" Address="0x00e722af" Value="e9a400000090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Skip intro logos" Note="Skips the Rockstar logo movie at startup." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x04877f43" Value="c7470801000000eb0f" />
+      <Line Type="bytes" Address="0x04877f50" Value="817f04a45f0e057502ebe8e940e8ffff" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Weather fix" Note="Fixes the weather getting stuck on sunny days (a bug in version 01.002.001). Rain, storms, fog and the seasons come back." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x018e7421" Value="6bc043660f1f440000" />
+      <Line Type="bytes" Address="0x018e742c" Value="41b9b5000000" />
+      <Line Type="bytes" Address="0x018e7435" Value="0f1f4000" />
+      <Line Type="bytes" Address="0x018e7439" Value="0f1f440000" />
+      <Line Type="bytes" Address="0x018e7445" Value="89d06690" />
+      <Line Type="bytes" Address="0x018e744d" Value="8d4272" />
+      <Line Type="bytes" Address="0x018e749f" Value="89d16690" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="No clothing" Note="Hold D-pad Down + press R3: clothes off / back on." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x09369800" Value="e84b7809f7b80000000085c07545488d151b9e0f05b9040000008b423025004400003d00440000751a8b423425004400003d00440000740b814a340044000031c0eb104881c2c0050000ffc975cce9ad29d1fd535541544155415641574883ec404189c74c8b254524d7044d85e40f84c5010000498b04244c89e7be59168294ff501084c00f84ae010000488b0dee35d8044c89e0482b0131d28b710848f7f625ffff0100488b4920ba0000feff23148109c24189d589c583e57f81cd80000000488d3d88f21802e8837709f741beffffffff8b0d93cc1902488d1590cc190231db39cb7332807a7a017521807a7d00751b0fb64260a8807413440fb7727841c1e6104109de4889542408eb0b4881c280000000ffc3ebca488d3d31f21802e8dc7609f74183feff743c488b54240840386a60740ec64260024489f7e84f24a4f9eb234183ff010f84ec000000c64260024489f7e8230100004489f7e898010000e9d30000004183ff020f84c90000004889e7488d742404ba02000000e8eefea3f98b1c246683fbff0f84aa00000089dfe8e600000085c00f848d0000004c89e789deba02000000e8032ba4f984c0747a0fb7c3c1e007488d0db2cb190240886c01604889e7488d742404ba02000000e89bfea3f98b1c246683fbff745b89dfe89700000085c074424c89e789de31d2e8bb2aa4f984c07432be00000000e849000000be00000000e83f000000be00000000e835000000be00000000e82b0000008b3c24e8d0000000eb0e807c240400750789dfe85723a4f94883c440415f415e415d415c5d5be9b427d1fd85f6742b53415441554189f441bd10000000488d7c24204489e631d2e8a326a4f984c0740541ffcd75e8415d415c5bc3534154415589fb488d3dc6f01802e8c17509f74531ed0fb7c33b05d1ca19027347c1e0074c8d25c9ca19024901c489d8c1e81066413b442478752d41807c247c00752541833c24007412498b3c24418b742408e81cca80fa84c0750c41c644247b0141bd01000000488d3d65f01802e8107509f74489e8415d415c5bc3534883ec6089fb44896c2448895c244c895c2450488d44244848890424488d05b36ed4fe4889442408488d05b72b68fb4889442410488d059b7709f74889442418488d4424504889442420488d056558d4fe4889442428488d05e9d252f74889442430488d056d7709f7488944243889dfbe01000000e8fce8cdfc4883c4605bc3" />
+      <Line Type="bytes" Address="0x0707c1fb" Value="e900d62e02" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Mandy replaces Lucia" Note="Play as Mandy instead of Lucia, with her own face and default outfit. Works with new games and loaded saves." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x09369700" Value="e89b4c1df8448b05f8805f054585c00f848c00000048bf387790b3fd0b4695e8820000004885c07478448b084489c981e1ffff3f0081f9ffff3f007464488b1534e97e054885d2745889c8c1e8030fb6040289ca83e2070fa3d07345488b35f5e87e054885f674398b05f2e87e05480fafc1488b34064885f6742648bf5698953fb4b6136be81c0000004885c0741248397e60740448897e604439087403448908e9eb2a1df84889f831d249f7f0486bd2584c8d154f805f054901d2418b4a044d8b5a184d8b520831c04d85d274194d85db741431d239ca730e49393cd27404ffc2ebf2498d0493c3" />
+      <Line Type="bytes" Address="0x0153c28c" Value="e96fd4e207" />
+      <Line Type="bytes" Address="0x09369b80" Value="488b052921d7044885c07505e9bf7409f7535541544155415641574883ec28574883ec08e8a77409f74c8b250021d7044d85e40f84b3020000498b04244c89e7be59168294ff501084c00f849c020000498b4424204885c00f848e0200008b981c02000085db0f8480020000488b0d3d2b1a024885c90f84700200008b1185d20f84660200004189d0ffca488b49084885c90f845402000089de21d64c8d0c764e8d0cc9458b114585d20f843c0200004139da740effc621d641ffc875dee929020000418b490c4d8b7110894c241c4d85f60f84140200004c89f285c90f8409020000817a04c0e9418274084883c220ffc9ebe741bfc0e94182418bbc249c000000e899b861f74885c00f84dc0100004889c331ed4531ed443bab600100007328e8140200004d85c97419418b41104439f80f84b4010000e8d10100007505bd0100000041ffc5ebcf85ed0f849b010000488d3d78ee1802e8737309f7488b3d8c5e5f05bec0e94182e832058afa4885c0746983783c007463488b3d705e5f05bec12c17dee816058afa4885c0744d83783c0074478b0d51c81902488d154ec8190231f639ce7345807a7a017526807a7e007520448b424c4c8b4a504d85c974134585c0740e45393974114983c10841ffc8ebed4883ea80ffc6ebc8488d3deded1802e8987209f7e9ff000000488d3ddced1802e8877209f7488b0d0031d8044c89e0482b0131d28b710885f60f84d900000048f7f625ffff0100488b4920ba0000feff23148109c289542418488d7c2410488d742414ba02000000e8affaa3f98b6c24106683fdff0f849d00000089efe81401000085c00f84800000004c89e789ee31d2e8c626a4f984c074704531ed443bab600100007333e8bb0000004d85c97424418b4110e881000000751989442428418b3989eee8b3aaccfc8b7c242889eee8a8aaccfc41ffc5ebc4c7442420c0e94182c744242400000000488d7c242089ee31d231c9e893abccfc84c0740d89ef8b742418e80b010000eb0e807c241400750789efe8241fa4f9488b7c2408e88a7109f74883c4085f4883c428415f415e415d415c5d5be9fefcffff85c074244439f8741f3d7406de42741b8b4c24244c89f285c9740d394204740b4883c220ffc9ebef83c901c34489e841b8abaaaaaa490fafc048c1e8218d0c404489ea29ca4c8b8cc3680100004d85c97409488d14924d8b4cd108c3534154415589fb488d3d58ec1802e8537109f74531ed0fb7c33b0563c619027347c1e0074c8d255bc619024901c489d8c1e81066413b442478752d41807c247c00752541833c24007412498b3c24418b742408e8aec580fa84c0750c41c644247b0141bd01000000488d3df7eb1802e8a27009f74489e8415d415c5bc3534883ec6089fb89742448895c244c895c2450488d44244848890424488d05466ad4fe4889442408488d054a2768fb4889442410488d052e7309f74889442418488d4424504889442420488d05f853d4fe4889442428488d057cce52f74889442430488d05007309f7488944243889dfbe01000000e88fe4cdfc4883c4605bc3" />
+      <Line Type="bytes" Address="0x0707c29b" Value="e8e0d82e02" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="60 FPS Unlock" Note="Experimental. Targets 60 FPS (16.67 ms min timestep); requires testing for gameplay speed." Author="emporeoo" PatchVer="1.0" AppVer="mask" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="mask" Address="8b 83 1c 0e 00 00 c6 05 aa 7c 84 0a ff 3d e8 03 00 00 0f 42 d0 85 c0 0f 44 d1 48 8b" Value="b83c00000090" />
+      <Line Type="mask" Address="41 8b 86 04 02 00 00 3d e8 03 00 00 0f 42 d0 85 c0 0f 44 d1 c5 ea 2a c2 c5 f2 5e c0" Value="b83c0000006690" />
+      <Line Type="mask" Address="8b 80 14 06 00 00 c4 e1 da 2a c0 c5 fa 10 0d fc 63 d0 05 31 c9 ba 80 00 00 00 c5 f2" Value="b83c00000090" />
+      <Line Type="mask" Address="8b 80 14 06 00 00 c4 e1 ea 2a c0 c5 fa 10 0d fe da a8 05 48 8b 1d ab be 56 0a 8a 05" Value="b83c00000090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="1080p Internal Resolution" Note="1920x1080 internal at 4K output. Enable one preset only; compatible with 60 FPS." Author="emporeoo" PatchVer="1.0" AppVer="mask" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="mask" Address="41 81 f8 70 08 00 00 75 1a 81 f9 00 0f 00 00 75 12 83 f8 03 75 0d c7 06 c0 08 00 00" Value="b80000003fc5f96ec0eb370f1f4000" />
+      <Line Type="mask" Address="c4 e2 79 18 05 23 0c 99 03 c5 f8 13 87 90 00 00 00 c3 cc cc cc cc cc cc cc cc cc cc" Value="48b80000003f0000003f48898790000000c3" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="900p Internal Resolution" Note="1600x900 internal at 4K output. Enable one preset only; compatible with 60 FPS." Author="emporeoo" PatchVer="1.0" AppVer="mask" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="mask" Address="41 81 f8 70 08 00 00 75 1a 81 f9 00 0f 00 00 75 12 83 f8 03 75 0d c7 06 c0 08 00 00" Value="b85555d53ec5f96ec0eb370f1f4000" />
+      <Line Type="mask" Address="c4 e2 79 18 05 23 0c 99 03 c5 f8 13 87 90 00 00 00 c3 cc cc cc cc cc cc cc cc cc cc" Value="48b85555d53e5555d53e48898790000000c3" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="720p Internal Resolution" Note="1280x720 internal at 4K output. Enable one preset only; compatible with 60 FPS." Author="emporeoo" PatchVer="1.0" AppVer="mask" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="mask" Address="41 81 f8 70 08 00 00 75 1a 81 f9 00 0f 00 00 75 12 83 f8 03 75 0d c7 06 c0 08 00 00" Value="b8abaaaa3ec5f96ec0eb370f1f4000" />
+      <Line Type="mask" Address="c4 e2 79 18 05 23 0c 99 03 c5 f8 13 87 90 00 00 00 c3 cc cc cc cc cc cc cc cc cc cc" Value="48b8abaaaa3eabaaaa3e48898790000000c3" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="First Person Toggle (Triangle + Circle)" Note="Experimental. Press Triangle + Circle in-game to toggle first/third person. Keep Touchpad bound to Map." Author="emporeoo" PatchVer="1.1" AppVer="mask" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="mask" Address="80 bb d4 00 00 00 01 8b 83 98 00 00 00 0f 84 f6 0c 00 00 c6 83 d4 00 00 00 00 c6 83 d3 00 00 00 00 31 c9 44 8a 9b d9 00 00 00 44 8b b3 ac 00 00" Offset="0x43ab2bb" Value="80bbd4000000018b83980000000f843b5ac5fb48837d80000f843a4dc5fb80bbd0000000000f852d4dc5fb6683bbd6000000000f851f4dc5fb8a0d21a30f0580e13080f9300f850d4dc5fb8a0d13a30f0580e13080f9300f84fb4cc5fb85c00f84e959c5fb83f8020f85ea4cc5fb48b800000000020000004889839800000031c0e9d24cc5fb" />
+      <Line Type="mask" Address="80 bb d4 00 00 00 01 8b 83 98 00 00 00 0f 84 f6 0c 00 00 c6 83 d4 00 00 00 00 c6 83 d3 00 00 00 00 31 c9 44 8a 9b d9 00 00 00 44 8b b3 ac 00 00" Value="e9b6b23a049090909090909090909090909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Low Screen-Space Shadow Samples" Note="Experimental. Forces minimum screen-space shadow samples; reduces shadow detail. FPS impact untested." Author="emporeoo" PatchVer="1.0" AppVer="mask" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="mask" Address="c5 ea 5c d1 c4 e2 79 a9 d1 c4 e3 69 0a ca 09 c5 fa 11 0d f8 de a3 05 c5 fa 10 0d 00" Value="c5f828d19090909090" />
+      <Line Type="mask" Address="c5 ea 5c d1 c4 e2 79 a9 d1 c4 e3 69 0a ca 09 c5 fa 11 0d bb de a3 05 c5 fa 10 0d c3" Value="c5f828d19090909090" />
+      <Line Type="mask" Address="c5 ea 5c d1 c4 e2 79 a9 d1 c4 e3 69 0a ca 09 c5 fa 11 0d 7e de a3 05 c5 fa 10 0d 86" Value="c5f828d19090909090" />
+      <Line Type="mask" Address="c5 ea 5c d1 c4 e2 79 a9 d1 c4 e3 69 0a ca 09 c5 fa 11 0d 41 de a3 05 c5 fa 10 0d 49" Value="c5f828d19090909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Reduced Moving Traffic (75% Multiplier)" Note="Experimental. Reduces moving traffic to 75% (parked cars unchanged); may affect free-roam gameplay." Author="emporeoo" PatchVer="1.0" AppVer="mask" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="mask" Address="c4 e2 79 18 0d 6c 48 21 06 c5 f9 fa c2 c5 fa 10 15 10 5d c0 08 c5 f8 5b c0 c5 f8 58" Value="c5fa7e0d112c360690" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Disable Vignette" Note="Removes dark screen edges by zeroing vignette intensity (visual only)." Author="emporeoo" PatchVer="1.0" AppVer="mask" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="mask" Address="c5 fa 10 25 4b 77 a5 05 8b 0d 49 77 a5 05 8a 15 47 77 a5 05 c5 f8 11 2d 07 77 a5 05" Value="c5d857e490909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Low Local Shadows" Note="Experimental. Forces lowest local-shadow quality tier (no effect if already active). FPS impact untested." Author="emporeoo" PatchVer="1.0" AppVer="mask" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="mask" Address="48 8d bb b8 22 00 00 4c 89 fe 4c 89 ea e8 39 a2 c3 fe 45 84 f6 74 60 44 8b a3 00 0e 00 00 8a 05 67 97 44 0a 84" Offset="0x4ff571b" Value="c783800c000000000000488dbbb8220000e9d6a800fb" />
+      <Line Type="mask" Address="48 8d bb b8 22 00 00 4c 89 fe 4c 89 ea e8 39 a2 c3 fe 45 84 f6 74 60 44 8b a3 00 0e 00 00 8a 05 67 97 44 0a 84" Value="e91657ff049090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Low Volumetric Lighting" Note="Experimental. Forces lowest volumetric-lighting preset; alters fog and light shafts. FPS impact untested." Author="emporeoo" PatchVer="1.0" AppVer="mask" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="mask" Address="8b 83 a8 0d 00 00 89 05 a3 0b ed 07 8b 83 a4 0d 00 00 89 05 9b 0b ed 07 8b 83 58 0c 00 00 89 05 af 12 14 09" Value="b80000000090" />
+    </PatchList>
+  </Metadata>
+</Patch>
