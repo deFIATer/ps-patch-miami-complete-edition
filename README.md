@@ -18,7 +18,7 @@ A single merged XML patch file (`PPSA38500.xml`) for **PS Patch System** that co
 - **Skip intro logos** (`v1.0`) — Skips the Rockstar logo movie at startup.
 - **Weather fix** (`v1.0`) — Fixes weather getting stuck on sunny days in `01.002.001` (restores rain, storms, fog, and seasons).
 - **No clothing** (`v1.0`) — Hold D-pad Down + press R3 to toggle clothes off/on.
-- **No clothing (Nearby NPCs)** (`v1.0`, *by deFIATer / ZiZc3*) — Hold D-pad Left + press Circle to remove clothes from nearby NPCs (within 15m, up to 16 per press). Works standalone and alongside `No clothing`.
+- **No clothing (Nearby NPCs)** (`v1.0`, *by deFIATer / ZiZc3*) — Hold D-pad Left + press R3 to remove clothes from nearby NPCs (within 15m, up to 16 per press). Works standalone and alongside `No clothing`.
 - **Mandy replaces Lucia** (`v1.0`) — Play as Mandy instead of Lucia, with her own face and default outfit (works with new games and loaded saves).
 
 ### By [emporeoo](https://github.com/emporeoo/miami) (`mask`)
