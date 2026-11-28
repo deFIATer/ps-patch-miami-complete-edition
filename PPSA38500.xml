@@ -234,4 +234,9 @@
       <Line Type="bytes" Address="0x0707c218" Value="e8e3f42e02" />
     </PatchList>
   </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Close game fix" Note="Fixes the hang and the CE-108255-1 error when you close the game from the PS menu after loading a save. Made by Eizovoid." Author="Eizovoid" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x069743b2" Value="01" />
+    </PatchList>
+  </Metadata>
 </Patch>
