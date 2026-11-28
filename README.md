@@ -1,4 +1,4 @@
-# ps-patch-miami-complete-edition (`v2.3`)
+# ps-patch-miami-complete-edition (`v2.4`)
 
 <p align="center">
   <strong>Complete merged XML patch pack for Grand Theft Auto VI (PS5) &mdash; PS Patch System</strong><br>
@@ -8,7 +8,7 @@
 - **Supported Title IDs:** `PPSA01547`, `PPSA29660`, `PPSA38500`
 - **Target ELF:** `eboot.bin`
 - **App Version:** `01.002.001` & `mask`
-- **Total Patches:** **25** (zero byte conflicts verified)
+- **Total Patches:** **27** (zero byte conflicts verified)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ### 📦 Installation (PS Patch System)
 
-1. Download **`PPSA38500.xml`** from the [v2.3 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.3) (or root of this repo).
+1. Download **`PPSA38500.xml`** from the [v2.4 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.4) (or root of this repo).
 2. Transfer it to your PS5 via FTP or USB file manager to:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
@@ -117,23 +117,26 @@
 
 ---
 
-### 📋 All Included Patches (25 total)
+### 📋 All Included Patches (27 total)
 
 - **By @Criminal (`01.002.001`):** `60 FPS`, `PS5 Pro uses PS5 preset`
 - **By [ZiZc3](https://github.com/ZiZc3/VI-Patch/) (`01.002.001`):** `No Vignette`, `No depth of field`, `Skip intro logos`, `Weather fix`, `No clothing`, `Mandy replaces Lucia`
 - **By [emporeoo](https://github.com/emporeoo/miami) (`mask`):** `60 FPS Unlock`, `1080p / 900p / 720p Internal Resolution`, `First Person Toggle (Triangle + Circle)`, `Low Screen-Space Shadow Samples`, `Reduced Moving Traffic (75% Multiplier)`, `Disable Vignette`, `Low Local Shadows`, `Low Volumetric Lighting`
+- **By [exploitizm](https://github.com/exploitizm/GTA-6-Patches) (`01.002.001`):** `Remove Regional Censorship` *(clears ANZ NoDrugs C001 flag)*, `Autosave Every 5 Minutes` *(auto-triggers SARC0015 every 5m, retries every 30s if blocked; cave relocated to `0x0936a400` to avoid conflict with `Max Relationship`)*
 - **By deFIATer / GTA6-PS5-Web-Trainer (`01.002.001`):** `No clothing (Nearby NPCs)` (`v2.1`), `Unlimited Health`, `Unlimited Stamina`, `Infinite Ammo`, `Max Relationship`, `Max Criminal Profile`, `Classic GTA Cheat Codes (Button Sequences)` (`v2.3`)
 
 ### 📁 Repository Structure
-- `PPSA38500.xml` — Complete merged XML file with all 25 patches.
+- `PPSA38500.xml` — Complete merged XML file with all 27 patches.
 - `Criminal/Criminal_PPS.xml` — Original patches by @Criminal.
 - `ZiZc3/ZiZc3_PPS.xml` — Original patches by ZiZc3 (`v1.1`).
 - `emporeoo/emporeoo_PPS.xml` — Original patches by emporeoo.
+- `exploitizm/exploitizm_PPS.xml` — Original patches by exploitizm.
 
 ### 🙏 Credits
 - **ZiZc3** — https://github.com/ZiZc3/VI-Patch/
 - **@Criminal**
 - **emporeoo** — https://github.com/emporeoo/miami
+- **exploitizm** — https://github.com/exploitizm/GTA-6-Patches
 - **illusionyy** — [ps-patch-system](https://github.com/illusionyy/ps-patch-system)
 
 ---
@@ -142,7 +145,7 @@
 
 ### 📦 Instalacja (PS Patch System)
 
-1. Pobierz plik **`PPSA38500.xml`** z [wydania v2.3](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.3) (lub głównego katalogu repozytorium).
+1. Pobierz plik **`PPSA38500.xml`** z [wydania v2.4](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.4) (lub głównego katalogu repozytorium).
 2. Skopiuj go na PS5 (przez FTP lub USB) do ścieżki:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
@@ -243,9 +246,10 @@
 
 ---
 
-### 📋 Wszystkie zawarte patche (25 łącznie)
+### 📋 Wszystkie zawarte patche (27 łącznie)
 
 - **@Criminal (`01.002.001`):** `60 FPS`, `PS5 Pro uses PS5 preset`
 - **[ZiZc3](https://github.com/ZiZc3/VI-Patch/) (`01.002.001`):** `No Vignette`, `No depth of field`, `Skip intro logos`, `Weather fix`, `No clothing`, `Mandy replaces Lucia`
 - **[emporeoo](https://github.com/emporeoo/miami) (`mask`):** `60 FPS Unlock`, `1080p / 900p / 720p Internal Resolution`, `First Person Toggle (Triangle + Circle)`, `Low Screen-Space Shadow Samples`, `Reduced Moving Traffic (75% Multiplier)`, `Disable Vignette`, `Low Local Shadows`, `Low Volumetric Lighting`
+- **[exploitizm](https://github.com/exploitizm/GTA-6-Patches) (`01.002.001`):** `Remove Regional Censorship` *(czyści flagę cenzury regionalnej NoDrugs C001 w wersji ANZ)*, `Autosave Every 5 Minutes` *(automatyczny zapis SARC0015 co 5 min, ponawia co 30 s gdy zablokowany; cave przeniesione pod `0x0936a400`, zero kolizji z `Max Relationship`)*
 - **deFIATer / GTA6-PS5-Web-Trainer (`01.002.001`):** `No clothing (Nearby NPCs)` (`v2.1`), `Unlimited Health`, `Unlimited Stamina`, `Infinite Ammo`, `Max Relationship`, `Max Criminal Profile`, `Classic GTA Cheat Codes (Button Sequences)` (`v2.3`)
