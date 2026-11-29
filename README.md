@@ -9,6 +9,7 @@
 - **Target ELF:** `eboot.bin`
 - **App Version:** `01.002.001`
 - **Total Patches:** **40** (zero unexpected byte conflicts verified across 144 ranges)
+- **Interactive XML Generator:** 👉 **[Open Custom PPSA38500.xml Generator](https://defiater.github.io/ps-patch-miami-complete-edition/)** *(pick patches, auto-resolve conflicts, download `PPSA38500.xml`)*
 
 ---
 

@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GTA VI PS5 (PPSA38500) — XML Patch Generator</title>
+  <style>
+    :root {
+      --bg: #0b0e17;
+      --panel: #131826;
+      --panel-2: #1a2133;
+      --border: #27314a;
+      --text: #eef2ff;
+      --muted: #9aa7c7;
+      --accent: #ff4fa3;
+      --accent-2: #38bdf8;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --err: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(1200px 600px at 15% -10%, rgba(255,79,163,0.14), transparent 60%),
+                  radial-gradient(1000px 600px at 90% 0%, rgba(56,189,248,0.12), transparent 55%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 18px 60px; }
+    header {
+      display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between;
+      margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0; font-size: 1.45rem; letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #fff, #93c5fd 60%, #f9a8d4);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .sub { color: var(--muted); font-size: 0.9rem; margin-top: 3px; }
+    .lang-switch { display: flex; gap: 6px; }
+    button, .btn {
+      font: inherit; cursor: pointer; border: 1px solid var(--border); background: var(--panel-2);
+      color: var(--text); padding: 8px 13px; border-radius: 10px; font-weight: 600; font-size: 0.88rem;
+      transition: transform .08s ease, border-color .15s ease, background .15s ease;
+    }
+    button:hover { border-color: var(--accent-2); }
+    button:active { transform: translateY(1px); }
+    button.primary {
+      background: linear-gradient(135deg, var(--accent), #7c3aed);
+      border-color: transparent; color: #fff;
+    }
+    button.primary:hover { filter: brightness(1.08); }
+    button.active { border-color: var(--accent); background: rgba(255,79,163,0.16); }
+
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px;
+      margin-bottom: 16px;
+    }
+    .toolbar-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .search {
+      background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      border-radius: 10px; padding: 8px 12px; min-width: 230px; font-size: 0.9rem;
+    }
+    .search:focus { outline: 2px solid var(--accent-2); border-color: transparent; }
+
+    .status-bar {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 12px 16px;
+      margin-bottom: 18px; position: sticky; top: 10px; z-index: 20;
+      backdrop-filter: blur(10px);
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .badge {
+      font-size: 0.8rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      border: 1px solid var(--border); background: var(--panel-2);
+    }
+    .badge.ok { color: #86efac; border-color: rgba(34,197,94,0.4); background: rgba(34,197,94,0.12); }
+    .badge.warn { color: #fde68a; border-color: rgba(245,158,11,0.45); background: rgba(245,158,11,0.14); }
+    .badge.err { color: #fca5a5; border-color: rgba(239,68,68,0.45); background: rgba(239,68,68,0.14); }
+
+    .alerts { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+    .alert {
+      padding: 10px 14px; border-radius: 12px; font-size: 0.88rem;
+      border: 1px solid rgba(245,158,11,0.45); background: rgba(245,158,11,0.11); color: #fef3c7;
+    }
+    .alert.err { border-color: rgba(239,68,68,0.5); background: rgba(239,68,68,0.12); color: #fecaca; }
+
+    .category { margin-bottom: 22px; }
+    .cat-title {
+      font-size: 1rem; font-weight: 700; color: var(--accent-2);
+      margin: 0 0 10px; display: flex; align-items: center; gap: 8px;
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 10px;
+    }
+    .card {
+      display: flex; gap: 11px; align-items: flex-start;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      padding: 12px; cursor: pointer; transition: border-color .15s ease, background .15s ease;
+    }
+    .card:hover { border-color: #3e4e75; }
+    .card.selected { border-color: var(--accent); background: rgba(255,79,163,0.08); }
+    .card.conflict-dim { opacity: 0.72; }
+    .card input[type="checkbox"] {
+      margin-top: 3px; width: 18px; height: 18px; accent-color: var(--accent); flex-shrink: 0;
+    }
+    .card-body { min-width: 0; flex: 1; }
+    .card-head { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: space-between; }
+    .card-name { font-weight: 700; font-size: 0.95rem; }
+    .pill {
+      font-size: 0.72rem; padding: 2px 7px; border-radius: 999px;
+      background: var(--panel-2); color: var(--muted); border: 1px solid var(--border);
+    }
+    .pill.mutex { color: #fcd34d; border-color: rgba(245,158,11,0.35); }
+    .card-note { color: var(--muted); font-size: 0.82rem; margin-top: 4px; word-break: break-word; }
+    .card-author { color: #7dd3fc; font-size: 0.76rem; margin-top: 5px; }
+
+    details.preview {
+      margin-top: 22px; background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px;
+    }
+    details.preview summary { cursor: pointer; font-weight: 700; color: var(--accent-2); }
+    pre {
+      margin: 12px 0 0; max-height: 380px; overflow: auto; background: #070a11;
+      padding: 12px; border-radius: 10px; font-size: 0.78rem; color: #cbd5e1; border: 1px solid var(--border);
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1 id="t-title">GTA VI PS5 (PPSA38500) — Generator XML Patchy</h1>
+        <div class="sub" id="t-sub">Wybierz patche z paczki, wykryj konflikty automatycznie i pobierz gotowy plik PPSA38500.xml</div>
+      </div>
+      <div class="lang-switch">
+        <button id="btn-pl" class="active" type="button">🇵🇱 Polski</button>
+        <button id="btn-en" type="button">🇬🇧 English</button>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <input id="search" class="search" type="search" placeholder="Szukaj patcha lub autora..." />
+        <button id="preset-rec" type="button">⭐ Zalecany zestaw</button>
+        <button id="preset-fps" type="button">⚡ 60 FPS + Wydajność</button>
+        <button id="preset-clear" type="button">🧹 Wyczyść</button>
+      </div>
+      <div class="toolbar-group">
+        <label class="btn" style="display:inline-flex;align-items:center;gap:6px;">
+          📂 <span id="t-load">Wczytaj lokalny XML</span>
+          <input id="file-input" type="file" accept=".xml" class="hidden" />
+        </label>
+      </div>
+    </div>
+
+    <div class="status-bar">
+      <div class="badges">
+        <span id="badge-count" class="badge">Wybrano: 0</span>
+        <span id="badge-conflict" class="badge ok">0 konfliktów bajtów</span>
+        <span id="badge-source" class="badge">PPSA38500.xml</span>
+      </div>
+      <div class="toolbar-group">
+        <button id="btn-copy" type="button">📋 Kopiuj XML</button>
+        <button id="btn-download" class="primary" type="button">⬇️ Pobierz PPSA38500.xml</button>
+      </div>
+    </div>
+
+    <div id="alerts" class="alerts"></div>
+    <div id="catalog"></div>
+
+    <details class="preview">
+      <summary id="t-preview">Podgląd wygenerowanego PPSA38500.xml</summary>
+      <pre id="xml-preview"></pre>
+    </details>
+  </div>
+
+  <script>
+    const MUTEX_GROUPS = [
+      { id: "fps", labelPl: "FPS (wybierz 1)", labelEn: "FPS (choose 1)", names: ["60 FPS", "40 FPS", "60 FPS Unlock"] },
+      { id: "res", labelPl: "Rozdzielczość (wybierz 1)", labelEn: "Resolution (choose 1)", names: ["1080p", "720p", "1080p Internal Resolution", "900p Internal Resolution", "720p Internal Resolution"] },
+      { id: "pro", labelPl: "PS5 Pro Preset (wybierz 1)", labelEn: "PS5 Pro Preset (choose 1)", names: ["PS5 Preset on PS5 Pro with TAA", "PS5 preset on PS5 Pro with PSSR"] },
+      { id: "weather", labelPl: "Pogoda (wybierz 1)", labelEn: "Weather (choose 1)", names: ["Weather fix", "Weather fix Classic"] },
+      { id: "uw", labelPl: "Ultrawide (wybierz 1)", labelEn: "Ultrawide (choose 1)", names: ["Ultrawide 21:9", "Ultrawide 32:9"] },
+      { id: "vig", labelPl: "Winieta (wybierz 1)", labelEn: "Vignette (choose 1)", names: ["No Vignette", "Disable Vignette"] },
+      { id: "censor", labelPl: "Cenzura ANZ (wybierz 1)", labelEn: "ANZ Censorship (choose 1)", names: ["Remove Regional Censorship", "Uncensored"] },
+      { id: "fpp", labelPl: "Pierwsza osoba (wybierz 1)", labelEn: "First Person (choose 1)", names: ["First person", "First Person Toggle (Triangle + Circle)"] },
+    ];
+
+    const CATEGORY_RULES = [
+      { id: "perf", pl: "⚡ Wydajność i Rozdzielczość", en: "⚡ Performance & Resolution", match: n => ["60 FPS","40 FPS","60 FPS Unlock","1080p","720p","1080p Internal Resolution","900p Internal Resolution","720p Internal Resolution","PS5 Preset on PS5 Pro with TAA","PS5 preset on PS5 Pro with PSSR","Low Screen-Space Shadow Samples","Low Local Shadows","Low Volumetric Lighting","Reduced Moving Traffic (75% Multiplier)"].includes(n) },
+      { id: "vis", pl: "🎨 Kamera, Obraz i Świat", en: "🎨 Camera, Visuals & World", match: n => ["No Vignette","Disable Vignette","No Dark Edges","No depth of field","No lens flare","Ultrawide 21:9","Ultrawide 32:9","First person","First Person Toggle (Triangle + Circle)","Weather fix","Weather fix Classic"].includes(n) },
+      { id: "fix", pl: "🛠️ Poprawki Systemowe i Regionalne", en: "🛠️ System & Regional Fixes", match: n => ["Skip intro logos","Close game fix","Autosave Every 5 Minutes","Remove Regional Censorship","Uncensored"].includes(n) },
+      { id: "fun", pl: "🎮 Cheaty, NPC i Rozrywka", en: "🎮 Cheats, NPCs & Fun", match: n => true },
+    ];
+
+    const I18N = {
+      pl: {
+        title: "GTA VI PS5 (PPSA38500) — Generator XML Patchy",
+        sub: "Wybierz patche z paczki, wykryj konflikty automatycznie i pobierz gotowy plik PPSA38500.xml",
+        search: "Szukaj patcha lub autora...",
+        rec: "⭐ Zalecany zestaw",
+        fps: "⚡ 60 FPS + Wydajność",
+        clear: "🧹 Wyczyść",
+        load: "Wczytaj lokalny XML",
+        copy: "📋 Kopiuj XML",
+        copied: "✅ Skopiowano!",
+        dl: "⬇️ Pobierz PPSA38500.xml",
+        preview: "Podgląd wygenerowanego PPSA38500.xml",
+        selected: n => `Wybrano: ${n}`,
+        okBytes: "0 konfliktów bajtów",
+        errBytes: n => `Wykryto kolizje bajtów: ${n}`,
+        fppCheatWarn: "⚠️ Masz włączone „First person (ZiZc3)” (R3 + Prawo) oraz „Classic GTA Cheat Codes” (Prawo + R3) — ten sam skrót na padzie! Zalecane: przełącz na „First Person Toggle (Triangle + Circle)” (emporeoo).",
+        mutexReplaced: (a, b) => `ℹ️ Odznaczono „${a}”, ponieważ koliduje z „${b}” w tej samej grupie.`,
+        loadErr: "Nie udało się automatycznie pobrać ./PPSA38500.xml (otwórz przez GitHub Pages / HTTP lub użyj przycisku „Wczytaj lokalny XML”).",
+      },
+      en: {
+        title: "GTA VI PS5 (PPSA38500) — XML Patch Generator",
+        sub: "Pick the patches you want, resolve conflicts automatically, and download a custom PPSA38500.xml",
+        search: "Search patch or author...",
+        rec: "⭐ Recommended Pack",
+        fps: "⚡ 60 FPS + Performance",
+        clear: "🧹 Clear All",
+        load: "Load Local XML",
+        copy: "📋 Copy XML",
+        copied: "✅ Copied!",
+        dl: "⬇️ Download PPSA38500.xml",
+        preview: "Preview generated PPSA38500.xml",
+        selected: n => `Selected: ${n}`,
+        okBytes: "0 byte conflicts",
+        errBytes: n => `Byte collisions detected: ${n}`,
+        fppCheatWarn: "⚠️ Both “First person (ZiZc3)” (R3 + Right) and “Classic GTA Cheat Codes” (Right + R3) are enabled and share the same pad combo! Recommended: switch to “First Person Toggle (Triangle + Circle)” (emporeoo).",
+        mutexReplaced: (a, b) => `ℹ️ Deselected “${a}” because it is mutually exclusive with “${b}”.`,
+        loadErr: "Could not auto-fetch ./PPSA38500.xml (serve via GitHub Pages / HTTP or use “Load Local XML”).",
+      },
+    };
+
+    let lang = "pl";
+    let patches = [];
+    let xmlHeaderComment = "";
+    const selected = new Set();
+    let infoNote = "";
+
+    function getMutexGroup(name) {
+      return MUTEX_GROUPS.find(g => g.names.includes(name)) || null;
+    }
+
+    function parseXmlText(xmlText, sourceLabel = "PPSA38500.xml") {
+      const doc = new DOMParser().parseFromString(xmlText, "application/xml");
+      if (doc.querySelector("parsererror")) {
+        alert("XML parse error!");
+        return;
+      }
+      const commentMatch = xmlText.match(/<!--[\s\S]*?-->/);
+      xmlHeaderComment = commentMatch ? commentMatch[0] : "";
+
+      patches = Array.from(doc.querySelectorAll("Patch > Metadata")).map((node, idx) => {
+        const name = node.getAttribute("Name") || `Patch ${idx + 1}`;
+        const ranges = [];
+        node.querySelectorAll("PatchList > Line").forEach(line => {
+          const type = line.getAttribute("Type");
+          const val = line.getAttribute("Value") || "";
+          if (type === "bytes") {
+            const addr = parseInt(line.getAttribute("Address"), 16);
+            ranges.push([addr, addr + Math.floor(val.length / 2)]);
+          } else if (type === "mask" && line.getAttribute("Offset")) {
+            const addr = parseInt(line.getAttribute("Offset"), 16);
+            ranges.push([addr, addr + Math.floor(val.length / 2)]);
+          }
+        });
+        return {
+          idx,
+          name,
+          note: node.getAttribute("Note") || "",
+          author: node.getAttribute("Author") || "",
+          appVer: node.getAttribute("AppVer") || "01.002.001",
+          rawXml: new XMLSerializer().serializeToString(node),
+          ranges,
+          mutex: getMutexGroup(name),
+        };
+      });
+
+      document.getElementById("badge-source").textContent = `${sourceLabel} (${patches.length})`;
+      selected.clear();
+      infoNote = "";
+      applyRecommendedPreset();
+    }
+
+    function detectByteCollisions() {
+      const active = patches.filter(p => selected.has(p.name));
+      const hits = [];
+      for (let i = 0; i < active.length; i++) {
+        for (let j = i + 1; j < active.length; j++) {
+          for (const [a1, b1] of active[i].ranges) {
+            for (const [a2, b2] of active[j].ranges) {
+              if (Math.max(a1, a2) < Math.min(b1, b2)) {
+                hits.push(`${active[i].name} ↔ ${active[j].name} (0x${Math.max(a1, a2).toString(16)})`);
+              }
+            }
+          }
+        }
+      }
+      return hits;
+    }
+
+    function buildOutputXml() {
+      const chosen = patches.filter(p => selected.has(p.name));
+      const lines = ['<?xml version="1.0" encoding="utf-8"?>'];
+      if (xmlHeaderComment) lines.push(xmlHeaderComment);
+      lines.push("<Patch>");
+      lines.push("  <TitleID>");
+      lines.push("    <ID>PPSA38500</ID>");
+      lines.push("  </TitleID>");
+      for (const p of chosen) {
+        lines.push("  " + p.rawXml.replace(/\s+xmlns="[^"]*"/g, ""));
+      }
+      lines.push("</Patch>");
+      return lines.join("\n") + "\n";
+    }
+
+    function togglePatch(name) {
+      const t = I18N[lang];
+      infoNote = "";
+      if (selected.has(name)) {
+        selected.delete(name);
+      } else {
+        const grp = getMutexGroup(name);
+        if (grp) {
+          for (const other of grp.names) {
+            if (other !== name && selected.has(other)) {
+              selected.delete(other);
+              infoNote = t.mutexReplaced(other, name);
+            }
+          }
+        }
+        selected.add(name);
+      }
+      render();
+    }
+
+    function applyRecommendedPreset() {
+      selected.clear();
+      infoNote = "";
+      [
+        "Skip intro logos",
+        "Close game fix",
+        "Weather fix",
+        "No Vignette",
+        "No depth of field",
+        "No clothing",
+        "No clothing (Nearby NPCs)",
+        "First Person Toggle (Triangle + Circle)",
+        "Classic GTA Cheat Codes (Button Sequences)",
+        "Autosave Every 5 Minutes",
+        "All Female NPCs Strippers (0x1366)",
+      ].forEach(n => { if (patches.some(p => p.name === n)) selected.add(n); });
+      render();
+    }
+
+    function applyFpsPreset() {
+      selected.clear();
+      infoNote = "";
+      [
+        "60 FPS",
+        "1080p",
+        "PS5 Preset on PS5 Pro with TAA",
+        "Skip intro logos",
+        "Close game fix",
+        "Weather fix",
+        "No Vignette",
+        "No Dark Edges",
+        "No depth of field",
+        "No lens flare",
+      ].forEach(n => { if (patches.some(p => p.name === n)) selected.add(n); });
+      render();
+    }
+
+    function render() {
+      const t = I18N[lang];
+      document.getElementById("t-title").textContent = t.title;
+      document.getElementById("t-sub").textContent = t.sub;
+      document.getElementById("search").placeholder = t.search;
+      document.getElementById("preset-rec").textContent = t.rec;
+      document.getElementById("preset-fps").textContent = t.fps;
+      document.getElementById("preset-clear").textContent = t.clear;
+      document.getElementById("t-load").textContent = t.load;
+      document.getElementById("btn-copy").textContent = t.copy;
+      document.getElementById("btn-download").textContent = t.dl;
+      document.getElementById("t-preview").textContent = t.preview;
+
+      document.getElementById("badge-count").textContent = t.selected(selected.size);
+      const collisions = detectByteCollisions();
+      const cb = document.getElementById("badge-conflict");
+      if (collisions.length === 0) {
+        cb.className = "badge ok";
+        cb.textContent = t.okBytes;
+      } else {
+        cb.className = "badge err";
+        cb.textContent = t.errBytes(collisions.length);
+      }
+
+      const alertsEl = document.getElementById("alerts");
+      alertsEl.innerHTML = "";
+      if (infoNote) {
+        const d = document.createElement("div");
+        d.className = "alert";
+        d.textContent = infoNote;
+        alertsEl.appendChild(d);
+      }
+      if (selected.has("First person") && selected.has("Classic GTA Cheat Codes (Button Sequences)")) {
+        const d = document.createElement("div");
+        d.className = "alert";
+        d.textContent = t.fppCheatWarn;
+        alertsEl.appendChild(d);
+      }
+      if (collisions.length > 0) {
+        const d = document.createElement("div");
+        d.className = "alert err";
+        d.textContent = collisions.join(" | ");
+        alertsEl.appendChild(d);
+      }
+
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const catalog = document.getElementById("catalog");
+      catalog.innerHTML = "";
+
+      const placed = new Set();
+      for (const cat of CATEGORY_RULES) {
+        const items = patches.filter(p => !placed.has(p.name) && cat.match(p.name) && (
+          !q || p.name.toLowerCase().includes(q) || p.note.toLowerCase().includes(q) || p.author.toLowerCase().includes(q)
+        ));
+        items.forEach(p => placed.add(p.name));
+        if (items.length === 0) continue;
+
+        const sec = document.createElement("section");
+        sec.className = "category";
+        const h = document.createElement("h2");
+        h.className = "cat-title";
+        h.textContent = lang === "pl" ? cat.pl : cat.en;
+        sec.appendChild(h);
+
+        const grid = document.createElement("div");
+        grid.className = "grid";
+        for (const p of items) {
+          const isSel = selected.has(p.name);
+          const card = document.createElement("label");
+          card.className = "card" + (isSel ? " selected" : "");
+          const cbInput = document.createElement("input");
+          cbInput.type = "checkbox";
+          cbInput.checked = isSel;
+          cbInput.addEventListener("change", () => togglePatch(p.name));
+
+          const body = document.createElement("div");
+          body.className = "card-body";
+          const head = document.createElement("div");
+          head.className = "card-head";
+          const nm = document.createElement("span");
+          nm.className = "card-name";
+          nm.textContent = p.name;
+          head.appendChild(nm);
+
+          if (p.mutex) {
+            const pill = document.createElement("span");
+            pill.className = "pill mutex";
+            pill.textContent = lang === "pl" ? p.mutex.labelPl : p.mutex.labelEn;
+            head.appendChild(pill);
+          }
+
+          const note = document.createElement("div");
+          note.className = "card-note";
+          note.textContent = p.note;
+          const auth = document.createElement("div");
+          auth.className = "card-author";
+          auth.textContent = `${p.author} · ${p.appVer}`;
+
+          body.appendChild(head);
+          body.appendChild(note);
+          body.appendChild(auth);
+          card.appendChild(cbInput);
+          card.appendChild(body);
+          grid.appendChild(card);
+        }
+        sec.appendChild(grid);
+        catalog.appendChild(sec);
+      }
+
+      document.getElementById("xml-preview").textContent = buildOutputXml();
+    }
+
+    document.getElementById("btn-pl").onclick = () => {
+      lang = "pl";
+      document.getElementById("btn-pl").classList.add("active");
+      document.getElementById("btn-en").classList.remove("active");
+      render();
+    };
+    document.getElementById("btn-en").onclick = () => {
+      lang = "en";
+      document.getElementById("btn-en").classList.add("active");
+      document.getElementById("btn-pl").classList.remove("active");
+      render();
+    };
+    document.getElementById("search").addEventListener("input", render);
+    document.getElementById("preset-rec").onclick = applyRecommendedPreset;
+    document.getElementById("preset-fps").onclick = applyFpsPreset;
+    document.getElementById("preset-clear").onclick = () => { selected.clear(); infoNote = ""; render(); };
+
+    document.getElementById("btn-copy").onclick = async () => {
+      await navigator.clipboard.writeText(buildOutputXml());
+      const btn = document.getElementById("btn-copy");
+      btn.textContent = I18N[lang].copied;
+      setTimeout(() => { btn.textContent = I18N[lang].copy; }, 1400);
+    };
+
+    document.getElementById("btn-download").onclick = () => {
+      const blob = new Blob([buildOutputXml()], { type: "application/xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "PPSA38500.xml";
+      a.click();
+      URL.revokeObjectURL(url);
+    };
+
+    document.getElementById("file-input").addEventListener("change", async (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      parseXmlText(await f.text(), f.name);
+    });
+
+    fetch("./PPSA38500.xml")
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(txt => parseXmlText(txt, "PPSA38500.xml"))
+      .catch(() => {
+        infoNote = I18N[lang].loadErr;
+        render();
+      });
+  </script>
+</body>
+</html>
