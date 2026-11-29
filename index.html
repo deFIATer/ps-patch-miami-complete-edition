@@ -315,7 +315,10 @@
 
     function buildOutputXml() {
       const chosen = patches.filter(p => selected.has(p.name));
-      const lines = ['<?xml version="1.0" encoding="utf-8"?>'];
+      const lines = [
+        '<?xml version="1.0" encoding="utf-8"?>',
+        '<!-- Generated with GTA VI PS5 XML Patch Generator: https://defiater.github.io/ps-patch-miami-complete-edition/ -->'
+      ];
       if (xmlHeaderComment) lines.push(xmlHeaderComment);
       lines.push("<Patch>");
       lines.push("  <TitleID>");
