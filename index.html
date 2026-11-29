@@ -146,10 +146,11 @@
 
     <div class="toolbar">
       <div class="toolbar-group">
-        <input id="search" class="search" type="search" placeholder="Szukaj patcha lub autora..." />
-        <button id="preset-rec" type="button">⭐ Zalecany zestaw</button>
-        <button id="preset-fps" type="button">⚡ 60 FPS + Wydajność</button>
-        <button id="preset-clear" type="button">🧹 Wyczyść</button>
+        <input id="search" class="search" type="search" placeholder="Search patch or author..." />
+        <button id="preset-rec" type="button">⭐ Recommended Pack</button>
+        <button id="preset-fat" type="button">⚡ PS5 Fat/Slim (60 FPS)</button>
+        <button id="preset-pro" type="button">🚀 PS5 Pro (60 FPS)</button>
+        <button id="preset-clear" type="button">🧹 Clear All</button>
       </div>
       <div class="toolbar-group">
         <label class="btn" style="display:inline-flex;align-items:center;gap:6px;">
@@ -205,7 +206,8 @@
         sub: "Wybierz patche z paczki, wykryj konflikty automatycznie i pobierz gotowy plik PPSA38500.xml",
         search: "Szukaj patcha lub autora...",
         rec: "⭐ Zalecany zestaw",
-        fps: "⚡ 60 FPS + Wydajność",
+        fat: "⚡ PS5 Fat/Slim (60 FPS)",
+        pro: "🚀 PS5 Pro (60 FPS)",
         clear: "🧹 Wyczyść",
         load: "Wczytaj lokalny XML",
         copy: "📋 Kopiuj XML",
@@ -227,7 +229,8 @@
         sub: "Pick the patches you want, resolve conflicts automatically, and download a custom PPSA38500.xml",
         search: "Search patch or author...",
         rec: "⭐ Recommended Pack",
-        fps: "⚡ 60 FPS + Performance",
+        fat: "⚡ PS5 Fat/Slim (60 FPS)",
+        pro: "🚀 PS5 Pro (60 FPS)",
         clear: "🧹 Clear All",
         load: "Load Local XML",
         copy: "📋 Copy XML",
@@ -371,7 +374,24 @@
       render();
     }
 
-    function applyFpsPreset() {
+    function applyFatSlimPreset() {
+      selected.clear();
+      infoNote = "";
+      [
+        "60 FPS",
+        "1080p",
+        "Skip intro logos",
+        "Close game fix",
+        "Weather fix",
+        "No Vignette",
+        "No Dark Edges",
+        "No depth of field",
+        "No lens flare",
+      ].forEach(n => { if (patches.some(p => p.name === n)) selected.add(n); });
+      render();
+    }
+
+    function applyPs5ProPreset() {
       selected.clear();
       infoNote = "";
       [
@@ -395,7 +415,8 @@
       document.getElementById("t-sub").textContent = t.sub;
       document.getElementById("search").placeholder = t.search;
       document.getElementById("preset-rec").textContent = t.rec;
-      document.getElementById("preset-fps").textContent = t.fps;
+      document.getElementById("preset-fat").textContent = t.fat;
+      document.getElementById("preset-pro").textContent = t.pro;
       document.getElementById("preset-clear").textContent = t.clear;
       document.getElementById("t-load").textContent = t.load;
       document.getElementById("btn-copy").textContent = t.copy;
@@ -537,7 +558,8 @@
     };
     document.getElementById("search").addEventListener("input", render);
     document.getElementById("preset-rec").onclick = applyRecommendedPreset;
-    document.getElementById("preset-fps").onclick = applyFpsPreset;
+    document.getElementById("preset-fat").onclick = applyFatSlimPreset;
+    document.getElementById("preset-pro").onclick = applyPs5ProPreset;
     document.getElementById("preset-clear").onclick = () => { selected.clear(); infoNote = ""; render(); };
 
     document.getElementById("btn-copy").onclick = async () => {
