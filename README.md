@@ -1,4 +1,4 @@
-# ps-patch-miami-complete-edition (`v3.0`)
+# ps-patch-miami-complete-edition (`v3.1`)
 
 <p align="center">
   <strong>Complete merged XML patch pack for Grand Theft Auto VI (PS5) &mdash; PS Patch System</strong><br>
@@ -16,7 +16,7 @@
 
 ### 📦 Installation (PS Patch System)
 
-1. Download **`PPSA38500.xml`** from the [v3.0 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.0) (or root of this repo).
+1. Download **`PPSA38500.xml`** from the [v3.1 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.1) (or root of this repo).
 2. Transfer it to your PS5 via FTP or USB file manager to:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
@@ -126,7 +126,7 @@
 ### 📋 All Included Patches (40 total)
 
 - **By @Criminal & Raul (`01.002.001`):** `60 FPS`, `PS5 Preset on PS5 Pro with TAA`, `PS5 preset on PS5 Pro with PSSR`
-- **By [ZiZc3](https://github.com/ZiZc3/VI-Patch/) & contributors (`01.002.001`):** `40 FPS` *(with Criminal, HSgod)*, `1080p` & `720p` *(with HSgod)*, `No Vignette`, `No Dark Edges` *(by OverkillLabs3)*, `No depth of field`, `No lens flare`, `Skip intro logos`, `Close game fix` *(by [Eizovoid](https://github.com/Eizovoid/gta-vi-ps5-patches) — fixes `CE-108255-1`)*, `Weather fix` *(story-aware, with TaPiOn-, idarius)*, `Weather fix Classic`, `First person` *(relocated cave `0x0936ba00`)*, `No clothing` *(updated, relocated helper caves `0x09369000`/`0x09369100`)*, `Mandy replaces Lucia`, `Uncensored` *(AU/NZ)*, `Ultrawide 21:9` & `Ultrawide 32:9` *(with Kemerd)*
+- **By [ZiZc3](https://github.com/ZiZc3/VI-Patch/) & contributors (`01.002.001`):** `40 FPS` *(with Criminal, HSgod)*, `1080p` & `720p` *(with HSgod)*, `No Vignette`, `No Dark Edges` *(by OverkillLabs3)*, `No depth of field`, `No lens flare`, `Skip intro logos`, `Close game fix` *(by [Eizovoid](https://github.com/Eizovoid/gta-vi-ps5-patches) — fixes `CE-108255-1`)*, `Weather fix` *(story-aware, with TaPiOn-, idarius)*, `Weather fix Classic`, `First person` *(relocated cave `0x0936ba00`)*, `No clothing` *(updated, relocated helper caves `0x0936ad00`/`0x0936ae00`)*, `Mandy replaces Lucia`, `Uncensored` *(AU/NZ)*, `Ultrawide 21:9` & `Ultrawide 32:9` *(with Kemerd)*
 - **By [emporeoo](https://github.com/emporeoo/miami) (`mask`):** `60 FPS Unlock`, `1080p / 900p / 720p Internal Resolution`, `First Person Toggle (Triangle + Circle)`, `Low Screen-Space Shadow Samples`, `Reduced Moving Traffic (75% Multiplier)`, `Disable Vignette`, `Low Local Shadows`, `Low Volumetric Lighting`
 - **By [exploitizm](https://github.com/exploitizm/GTA-6-Patches) (`01.002.001`):** `Remove Regional Censorship` *(clears ANZ NoDrugs C001 flag)*, `Autosave Every 5 Minutes` *(auto-triggers SARC0015 every 5m, retries every 30s if blocked; cave relocated to `0x0936b900`)*
 - **By czupryneq / deFIATer (`01.002.001`):** `All Female NPCs Strippers (0x1366)` *(replaces all ambient street females with club stripper model `0x1366`; keeps story characters, males and animals untouched)*
@@ -153,7 +153,7 @@
 
 ### 📦 Instalacja (PS Patch System)
 
-1. Pobierz plik **`PPSA38500.xml`** z [wydania v3.0](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.0) (lub głównego katalogu repozytorium).
+1. Pobierz plik **`PPSA38500.xml`** z [wydania v3.1](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.1) (lub głównego katalogu repozytorium).
 2. Skopiuj go na PS5 (przez FTP lub USB) do ścieżki:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
@@ -263,7 +263,7 @@
 ### 📋 Wszystkie zawarte patche (40 łącznie)
 
 - **@Criminal & Raul (`01.002.001`):** `60 FPS`, `PS5 Preset on PS5 Pro with TAA`, `PS5 preset on PS5 Pro with PSSR`
-- **[ZiZc3](https://github.com/ZiZc3/VI-Patch/) i współautorzy (`01.002.001`):** `40 FPS` *(z Criminal, HSgod)*, `1080p` & `720p` *(z HSgod)*, `No Vignette`, `No Dark Edges` *(OverkillLabs3)*, `No depth of field`, `No lens flare`, `Skip intro logos`, `Close game fix` *([Eizovoid](https://github.com/Eizovoid/gta-vi-ps5-patches) — naprawia `CE-108255-1`)*, `Weather fix` *(zgodny z fabułą, z TaPiOn-, idarius)*, `Weather fix Classic`, `First person` *(cave przeniesione pod `0x0936ba00`)*, `No clothing` *(zaktualizowany, cave pomocnicze `0x09369000`/`0x09369100`)*, `Mandy replaces Lucia`, `Uncensored` *(AU/NZ)*, `Ultrawide 21:9` & `Ultrawide 32:9` *(z Kemerd)*
+- **[ZiZc3](https://github.com/ZiZc3/VI-Patch/) i współautorzy (`01.002.001`):** `40 FPS` *(z Criminal, HSgod)*, `1080p` & `720p` *(z HSgod)*, `No Vignette`, `No Dark Edges` *(OverkillLabs3)*, `No depth of field`, `No lens flare`, `Skip intro logos`, `Close game fix` *([Eizovoid](https://github.com/Eizovoid/gta-vi-ps5-patches) — naprawia `CE-108255-1`)*, `Weather fix` *(zgodny z fabułą, z TaPiOn-, idarius)*, `Weather fix Classic`, `First person` *(cave przeniesione pod `0x0936ba00`)*, `No clothing` *(zaktualizowany, cave pomocnicze `0x0936ad00`/`0x0936ae00`)*, `Mandy replaces Lucia`, `Uncensored` *(AU/NZ)*, `Ultrawide 21:9` & `Ultrawide 32:9` *(z Kemerd)*
 - **[emporeoo](https://github.com/emporeoo/miami) (`mask`):** `60 FPS Unlock`, `1080p / 900p / 720p Internal Resolution`, `First Person Toggle (Triangle + Circle)`, `Low Screen-Space Shadow Samples`, `Reduced Moving Traffic (75% Multiplier)`, `Disable Vignette`, `Low Local Shadows`, `Low Volumetric Lighting`
 - **[exploitizm](https://github.com/exploitizm/GTA-6-Patches) (`01.002.001`):** `Remove Regional Censorship` *(czyści flagę cenzury regionalnej NoDrugs C001 w wersji ANZ)*, `Autosave Every 5 Minutes` *(automatyczny zapis SARC0015 co 5 min, ponawia co 30 s gdy zablokowany; cave przeniesione pod `0x0936b900`)*
 - **czupryneq / deFIATer (`01.002.001`):** `All Female NPCs Strippers (0x1366)` *(zamienia wszystkie damskie modele ambientowe na ulicy w tancerkę klubową `0x1366`; nie rusza postaci fabularnych, mężczyzn ani zwierząt)*
