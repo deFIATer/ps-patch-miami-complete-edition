@@ -33,7 +33,7 @@
 > - **Ultrawide:** Choose **only one** (`Ultrawide 21:9` *or* `Ultrawide 32:9`).
 > - **Vignette:** Choose **only one** (`No Vignette` *or* `Disable Vignette`).
 > - **ANZ Censorship:** Choose **only one** (`Uncensored` *or* `Remove Regional Censorship`).
-> - **First Person:** Choose **only one** (`First person` `R3 + D-pad Right` *or* `First Person Toggle (Triangle + Circle)`).
+> - **First Person:** Choose **only one** (`First person` `R3 + D-pad Right` *or* `First Person Toggle (Triangle + Circle)`). **Tip:** if you also use **Classic GTA Cheat Codes**, use **`First Person Toggle (Triangle + Circle)`** by `emporeoo`, because `First person` by `ZiZc3` shares `R3 + D-pad Right` with arming cheat input.
 
 ---
 
@@ -45,8 +45,8 @@
 | --- | --- | --- |
 | **No clothing (Player)** | Hold <kbd>⬇️ D-pad Down</kbd> + <kbd>R3</kbd> | Toggles clothes **OFF / BACK ON** for Jason / Lucia *(updated ZiZc3 v2)* |
 | **No clothing (Nearby NPCs)** `v2.1` | Hold <kbd>⬅️ D-pad Left</kbd> + <kbd>R3</kbd> | Toggles clothes **OFF / BACK ON** for the **20 closest NPCs** (sorted by 3D distance within 25 m) |
-| **First person (ZiZc3)** | <kbd>R3</kbd> + <kbd>➡️ D-pad Right</kbd> | Switches between first and third person *(note: shares R3+Right with Cheat Arming if both enabled)* |
-| **First Person Toggle (emporeoo)** | <kbd>△</kbd> + <kbd>○</kbd> | Toggles first-person / third-person camera *(keep Touchpad bound to Map)* |
+| **First person (ZiZc3)** | <kbd>R3</kbd> + <kbd>➡️ D-pad Right</kbd> | Switches between first and third person *(shares `R3 + Right` with Cheat Arming — if using Classic GTA Cheat Codes, prefer **First Person Toggle (emporeoo)** below)* |
+| **First Person Toggle (emporeoo)** | <kbd>△</kbd> + <kbd>○</kbd> | Toggles first-person / third-person camera *(recommended if using Classic GTA Cheat Codes; keep Touchpad bound to Map)* |
 
 ---
 
@@ -170,7 +170,7 @@
 > - **Ultrawide:** Wybierz **tylko jeden** (`Ultrawide 21:9` *albo* `Ultrawide 32:9`).
 > - **Winieta:** Wybierz **tylko jeden** (`No Vignette` *albo* `Disable Vignette`).
 > - **Cenzura ANZ:** Wybierz **tylko jeden** (`Uncensored` *albo* `Remove Regional Censorship`).
-> - **Pierwsza osoba:** Wybierz **tylko jeden** (`First person` `R3 + Prawo` *albo* `First Person Toggle (Triangle + Circle)`).
+> - **Pierwsza osoba:** Wybierz **tylko jeden** (`First person` `R3 + Prawo` *albo* `First Person Toggle (Triangle + Circle)`). **Wskazówka:** jeśli korzystasz też z **Classic GTA Cheat Codes**, lepiej włącz **`First Person Toggle (Triangle + Circle)`** od `emporeoo`, bo `First person` od `ZiZc3` ma ten sam skrót (`R3 + D-pad Prawo`) co uzbrajanie kodów.
 
 ---
 
@@ -182,8 +182,8 @@
 | --- | --- | --- |
 | **Bez ubrań (Gracz)** | Przytrzymaj <kbd>⬇️ D-pad Dół</kbd> + <kbd>R3</kbd> | Przełącza ubrania **WYŁ / WŁ** (Jason / Lucia) *(zaktualizowane ZiZc3 v2)* |
 | **Bez ubrań (Pobliscy NPC)** `v2.1` | Przytrzymaj <kbd>⬅️ D-pad Lewo</kbd> + <kbd>R3</kbd> | Przełącza ubrania **WYŁ / WŁ** dla **20 najbliższych NPC** (sortowane po dystansie 3D w promieniu 25 m) |
-| **Pierwsza osoba (ZiZc3)** | <kbd>R3</kbd> + <kbd>➡️ D-pad Prawo</kbd> | Przełącza widok FPP / TPP *(uwaga: ten sam skrót co uzbrojenie kodów GTA)* |
-| **Widok z pierwszej osoby (emporeoo)** | <kbd>△</kbd> + <kbd>○</kbd> | Przełącza kamerę FPP / TPP *(zostaw Touchpad przypisany do Mapy)* |
+| **Pierwsza osoba (ZiZc3)** | <kbd>R3</kbd> + <kbd>➡️ D-pad Prawo</kbd> | Przełącza widok FPP / TPP *(ten sam skrót co uzbrojenie kodów GTA — jeśli używasz Classic GTA Cheat Codes, wybierz **First Person Toggle (emporeoo)** poniżej)* |
+| **Widok z pierwszej osoby (emporeoo)** | <kbd>△</kbd> + <kbd>○</kbd> | Przełącza kamerę FPP / TPP *(zalecane przy używaniu Classic GTA Cheat Codes; zostaw Touchpad przypisany do Mapy)* |
 
 ---
 
