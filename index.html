@@ -137,6 +137,7 @@
         <div class="sub" id="t-sub">Wybierz patche z paczki, wykryj konflikty automatycznie i pobierz gotowy plik PPSA38500.xml</div>
       </div>
       <div class="lang-switch">
+        <a class="btn" href="./cheat-codes/" id="t-cheats-nav" style="text-decoration:none;display:inline-flex;align-items:center;">🎮 Cheat Codes</a>
         <button id="btn-pl" type="button">🇵🇱 Polski</button>
         <button id="btn-en" class="active" type="button">🇬🇧 English</button>
       </div>
@@ -213,6 +214,9 @@
         selected: n => `Wybrano: ${n}`,
         okBytes: "0 konfliktów bajtów",
         errBytes: n => `Wykryto kolizje bajtów: ${n}`,
+        cheatsNav: "🎮 Ściągawka kodów (/cheat-codes)",
+        cheatsHint: "💡 Wskazówka: Zamiast stałego patcha możesz użyć „Classic GTA Cheat Codes” i aktywować kody padem w razie potrzeby.",
+        cheatsLink: "🎮 Otwórz interaktywną ściągawkę kodów (/cheat-codes) →",
         fppCheatWarn: "⚠️ Masz włączone „First person (ZiZc3)” (R3 + Prawo) oraz „Classic GTA Cheat Codes” (Prawo + R3) — ten sam skrót na padzie! Zalecane: przełącz na „First Person Toggle (Triangle + Circle)” (emporeoo).",
         mutexReplaced: (a, b) => `ℹ️ Odznaczono „${a}”, ponieważ koliduje z „${b}” w tej samej grupie.`,
         loadErr: "Nie udało się automatycznie pobrać ./PPSA38500.xml (otwórz przez GitHub Pages / HTTP lub użyj przycisku „Wczytaj lokalny XML”).",
@@ -232,6 +236,9 @@
         selected: n => `Selected: ${n}`,
         okBytes: "0 byte conflicts",
         errBytes: n => `Byte collisions detected: ${n}`,
+        cheatsNav: "🎮 Cheat Codes Guide",
+        cheatsHint: "💡 Tip: Prefer on-demand cheats via controller? Use “Classic GTA Cheat Codes” instead.",
+        cheatsLink: "🎮 Open Interactive Cheat Codes Sheet (/cheat-codes) →",
         fppCheatWarn: "⚠️ Both “First person (ZiZc3)” (R3 + Right) and “Classic GTA Cheat Codes” (Right + R3) are enabled and share the same pad combo! Recommended: switch to “First Person Toggle (Triangle + Circle)” (emporeoo).",
         mutexReplaced: (a, b) => `ℹ️ Deselected “${a}” because it is mutually exclusive with “${b}”.`,
         loadErr: "Could not auto-fetch ./PPSA38500.xml (serve via GitHub Pages / HTTP or use “Load Local XML”).",
@@ -390,6 +397,7 @@
       document.getElementById("btn-copy").textContent = t.copy;
       document.getElementById("btn-download").textContent = t.dl;
       document.getElementById("t-preview").textContent = t.preview;
+      document.getElementById("t-cheats-nav").textContent = t.cheatsNav;
 
       document.getElementById("badge-count").textContent = t.selected(selected.size);
       const collisions = detectByteCollisions();
@@ -478,6 +486,27 @@
 
           body.appendChild(head);
           body.appendChild(note);
+
+          if (["Unlimited Health","Unlimited Stamina","Max Relationship","Infinite Ammo","Max Criminal Profile"].includes(p.name)) {
+            const tip = document.createElement("div");
+            tip.className = "card-note";
+            tip.style.color = "#fde68a";
+            tip.textContent = t.cheatsHint;
+            body.appendChild(tip);
+          }
+
+          if (p.name === "Classic GTA Cheat Codes (Button Sequences)") {
+            const linkWrap = document.createElement("div");
+            linkWrap.style.marginTop = "6px";
+            const a = document.createElement("a");
+            a.href = "./cheat-codes/";
+            a.textContent = t.cheatsLink;
+            a.style.cssText = "color:#38bdf8;font-size:0.82rem;font-weight:700;text-decoration:none;";
+            a.addEventListener("click", ev => ev.stopPropagation());
+            linkWrap.appendChild(a);
+            body.appendChild(linkWrap);
+          }
+
           body.appendChild(auth);
           card.appendChild(cbInput);
           card.appendChild(body);

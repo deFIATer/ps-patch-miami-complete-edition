@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Classic GTA Cheat Codes (DualSense) — GTA VI PS5</title>
+  <style>
+    :root {
+      --bg: #0b0e17;
+      --panel: #131826;
+      --panel-2: #1a2133;
+      --border: #27314a;
+      --text: #eef2ff;
+      --muted: #9aa7c7;
+      --accent: #ff4fa3;
+      --accent-2: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(1200px 600px at 15% -10%, rgba(255,79,163,0.14), transparent 60%),
+                  radial-gradient(1000px 600px at 90% 0%, rgba(56,189,248,0.12), transparent 55%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 18px 60px; }
+    header {
+      display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between;
+      margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0; font-size: 1.45rem; letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #fff, #93c5fd 60%, #f9a8d4);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .sub { color: var(--muted); font-size: 0.9rem; margin-top: 3px; }
+    .nav-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    a.btn, button {
+      font: inherit; cursor: pointer; border: 1px solid var(--border); background: var(--panel-2);
+      color: var(--text); padding: 8px 13px; border-radius: 10px; font-weight: 600; font-size: 0.88rem;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+      transition: border-color .15s ease, background .15s ease;
+    }
+    a.btn:hover, button:hover { border-color: var(--accent-2); }
+    button.active { border-color: var(--accent); background: rgba(255,79,163,0.16); }
+
+    .howto {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px;
+      margin-bottom: 18px;
+    }
+    .step {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+    }
+    .step-num {
+      font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;
+      color: var(--accent-2); margin-bottom: 4px;
+    }
+    .step-text { font-size: 0.9rem; color: var(--text); }
+
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px;
+      margin-bottom: 18px;
+    }
+    .filters { display: flex; flex-wrap: wrap; gap: 6px; }
+    .search {
+      background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      border-radius: 10px; padding: 8px 12px; min-width: 220px; font-size: 0.9rem;
+    }
+    .search:focus { outline: 2px solid var(--accent-2); border-color: transparent; }
+
+    .spotlight {
+      background: linear-gradient(135deg, rgba(255,79,163,0.12), rgba(56,189,248,0.1));
+      border: 1px solid var(--accent); border-radius: 14px; padding: 16px; margin-bottom: 20px;
+      display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between;
+    }
+    .spotlight-title { font-size: 1.08rem; font-weight: 800; }
+    .spotlight-cat { font-size: 0.8rem; color: var(--muted); }
+
+    .category { margin-bottom: 22px; }
+    .cat-title { font-size: 1rem; font-weight: 700; color: var(--accent-2); margin: 0 0 10px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 10px;
+    }
+    .cheat-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
+      cursor: pointer; transition: border-color .15s ease, transform .08s ease;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .cheat-card:hover { border-color: var(--accent-2); }
+    .cheat-card.focused { border-color: var(--accent); background: rgba(255,79,163,0.08); }
+    .cheat-name { font-weight: 700; font-size: 0.95rem; }
+    .combo-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.85rem; }
+    .arrow { color: var(--muted); font-weight: 700; }
+
+    kbd.ps {
+      display: inline-flex; align-items: center; justify-content: center; gap: 3px;
+      min-width: 28px; height: 28px; padding: 0 8px; border-radius: 8px;
+      background: #0f1422; border: 1px solid #334155; box-shadow: inset 0 -2px 0 #090d16;
+      font-family: inherit; font-weight: 800; font-size: 0.82rem; color: #f8fafc;
+    }
+    kbd.ps.tri { color: #34d399; border-color: rgba(52,211,153,0.45); }
+    kbd.ps.cir { color: #fb7185; border-color: rgba(251,113,133,0.45); }
+    kbd.ps.sq  { color: #f472b6; border-color: rgba(244,114,182,0.45); }
+    kbd.ps.x   { color: #60a5fa; border-color: rgba(96,165,250,0.45); }
+    kbd.ps.arm { color: #fde68a; border-color: rgba(245,158,11,0.45); }
+    .spotlight kbd.ps { min-width: 36px; height: 36px; font-size: 0.98rem; padding: 0 11px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1 id="t-title">Classic GTA Cheat Codes — DualSense Cheat Sheet</h1>
+        <div class="sub" id="t-sub">Interactive 3-button sequences for GTA VI PS5 (PPSA38500 · 32 cheats)</div>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="../" id="t-back">← Back to XML Generator</a>
+        <button id="btn-pl" type="button">🇵🇱 Polski</button>
+        <button id="btn-en" class="active" type="button">🇬🇧 English</button>
+      </div>
+    </header>
+
+    <div class="howto">
+      <div class="step">
+        <div class="step-num" id="s1-t">Step 1 · Arm Input</div>
+        <div class="step-text" id="s1-d">Hold <kbd class="ps arm">➡️ D-pad Right</kbd> + press <kbd class="ps arm">R3</kbd> (~6 second window).</div>
+      </div>
+      <div class="step">
+        <div class="step-num" id="s2-t">Step 2 · Release &amp; Enter 3 Buttons</div>
+        <div class="step-text" id="s2-d">Release both buttons, then press the 3-button sequence in order.</div>
+      </div>
+      <div class="step">
+        <div class="step-num" id="s3-t">Step 3 · Auto Disarm</div>
+        <div class="step-text" id="s3-d">The cheat activates immediately and disarms. Invalid combos safely do nothing.</div>
+      </div>
+    </div>
+
+    <div id="spotlight" class="spotlight"></div>
+
+    <div class="toolbar">
+      <div class="filters" id="filters"></div>
+      <input id="search" class="search" type="search" placeholder="Search cheat or vehicle..." />
+    </div>
+
+    <div id="list"></div>
+  </div>
+
+  <script>
+    const CHEATS = [
+      // Supercars
+      { cat: "super", nameEn: "Thrax", namePl: "Thrax", seq: ["△", "⬆️", "⬆️"] },
+      { cat: "super", nameEn: "Emerus", namePl: "Emerus", seq: ["△", "➡️", "➡️"] },
+      { cat: "super", nameEn: "Vitello", namePl: "Vitello", seq: ["△", "⬇️", "⬇️"] },
+      // Sports & Classic
+      { cat: "sports", nameEn: "Itali RSX", namePl: "Itali RSX", seq: ["○", "⬆️", "⬆️"] },
+      { cat: "sports", nameEn: "Comet Retro", namePl: "Comet Retro", seq: ["○", "➡️", "➡️"] },
+      { cat: "sports", nameEn: "Infernus '96", namePl: "Infernus '96", seq: ["○", "⬇️", "⬇️"] },
+      // Muscle
+      { cat: "muscle", nameEn: "Gauntlet Hellfire", namePl: "Gauntlet Hellfire", seq: ["□", "⬆️", "⬆️"] },
+      { cat: "muscle", nameEn: "Gauntlet Classic", namePl: "Gauntlet Classic", seq: ["□", "➡️", "➡️"] },
+      { cat: "muscle", nameEn: "Vigero ZX", namePl: "Vigero ZX", seq: ["□", "⬇️", "⬇️"] },
+      // Motorcycles
+      { cat: "moto", nameEn: "SFB 1000", namePl: "SFB 1000", seq: ["L1", "⬆️", "⬆️"] },
+      { cat: "moto", nameEn: "Alvino V1", namePl: "Alvino V1", seq: ["L1", "➡️", "➡️"] },
+      { cat: "moto", nameEn: "Carbon RS", namePl: "Carbon RS", seq: ["L1", "⬇️", "⬇️"] },
+      { cat: "moto", nameEn: "Sanchez (Off-Road)", namePl: "Sanchez (Terenowy)", seq: ["L1", "⬅️", "⬅️"] },
+      { cat: "moto", nameEn: "Cliffhanger (Off-Road)", namePl: "Cliffhanger (Terenowy)", seq: ["L1", "△", "△"] },
+      { cat: "moto", nameEn: "Manchez (Off-Road)", namePl: "Manchez (Terenowy)", seq: ["L1", "○", "○"] },
+      // Planes
+      { cat: "plane", nameEn: "P-996 LAZER (Jet)", namePl: "P-996 LAZER (Myśliwiec)", seq: ["R2", "⬆️", "⬆️"] },
+      { cat: "plane", nameEn: "Shamal (Jet)", namePl: "Shamal (Odrzutowiec)", seq: ["R2", "➡️", "➡️"] },
+      { cat: "plane", nameEn: "Nimbus (Jet)", namePl: "Nimbus (Odrzutowiec)", seq: ["R2", "⬇️", "⬇️"] },
+      { cat: "plane", nameEn: "Mallard (Stunt Plane)", namePl: "Mallard (Akrobacyjny)", seq: ["R2", "⬅️", "⬅️"] },
+      // Helicopters
+      { cat: "heli", nameEn: "Buzzard", namePl: "Buzzard", seq: ["L2", "⬆️", "⬆️"] },
+      { cat: "heli", nameEn: "Valkyrie", namePl: "Valkyrie", seq: ["L2", "➡️", "➡️"] },
+      { cat: "heli", nameEn: "Volatus", namePl: "Volatus", seq: ["L2", "⬇️", "⬇️"] },
+      // Time of Day
+      { cat: "time", nameEn: "Morning (08:00)", namePl: "Rano (08:00)", seq: ["⬆️", "⬆️", "⬆️"] },
+      { cat: "time", nameEn: "Noon (12:00)", namePl: "Południe (12:00)", seq: ["⬆️", "➡️", "➡️"] },
+      { cat: "time", nameEn: "Sunset (19:00)", namePl: "Zachód słońca (19:00)", seq: ["⬆️", "⬇️", "⬇️"] },
+      { cat: "time", nameEn: "Midnight (00:00)", namePl: "Północ (00:00)", seq: ["⬆️", "⬅️", "⬅️"] },
+      // Actions
+      { cat: "act", nameEn: "Repair Vehicle (Instant)", namePl: "Napraw pojazd (natychmiast)", seq: ["R1", "○", "○"] },
+      { cat: "act", nameEn: "Vehicle Auto-Repair (Toggle ON/OFF)", namePl: "Auto-naprawa pojazdu (WŁ / WYŁ)", seq: ["R1", "□", "□"] },
+      { cat: "act", nameEn: "Full Health & Repair", namePl: "Pełne zdrowie + naprawa", seq: ["R1", "✕", "✕"] },
+      { cat: "act", nameEn: "Lower Wanted Level", namePl: "Zmniejsz poziom policji", seq: ["R1", "⬇️", "⬇️"] },
+      { cat: "act", nameEn: "Raise Wanted Level", namePl: "Zwiększ poziom policji", seq: ["R1", "⬆️", "⬆️"] },
+      { cat: "act", nameEn: "Cycle Weather", namePl: "Zmień pogodę", seq: ["R1", "➡️", "➡️"] },
+    ];
+
+    const CATS = [
+      { id: "all", en: "All (32)", pl: "Wszystkie (32)" },
+      { id: "act", en: "⚡ Actions", pl: "⚡ Akcje" },
+      { id: "super", en: "🏎️ Supercars", pl: "🏎️ Supersamochody" },
+      { id: "sports", en: "🚗 Sports", pl: "🚗 Sportowe" },
+      { id: "muscle", en: "💪 Muscle", pl: "💪 Muscle" },
+      { id: "moto", en: "🏍️ Motorcycles", pl: "🏍️ Motocykle" },
+      { id: "plane", en: "✈️ Planes", pl: "✈️ Samoloty" },
+      { id: "heli", en: "🚁 Helicopters", pl: "🚁 Helikoptery" },
+      { id: "time", en: "🕒 Time", pl: "🕒 Pora dnia" },
+    ];
+
+    const I18N = {
+      en: {
+        title: "Classic GTA Cheat Codes — DualSense Cheat Sheet",
+        sub: "Interactive 3-button sequences for GTA VI PS5 (PPSA38500 · 32 cheats)",
+        back: "← Back to XML Generator",
+        s1t: "Step 1 · Arm Input",
+        s1d: 'Hold <kbd class="ps arm">➡️ D-pad Right</kbd> + press <kbd class="ps arm">R3</kbd> (~6 second window).',
+        s2t: "Step 2 · Release & Enter 3 Buttons",
+        s2d: "Release both buttons, then press the 3-button sequence below in order.",
+        s3t: "Step 3 · Auto Disarm",
+        s3d: "The cheat activates immediately and disarms. Invalid combos safely do nothing.",
+        search: "Search cheat or vehicle...",
+        spotHint: "Click any cheat card below to pin its combo here while playing",
+      },
+      pl: {
+        title: "Klasyczne kody GTA — Ściągawka na pada DualSense",
+        sub: "Interaktywne sekwencje 3 guzików dla GTA VI PS5 (PPSA38500 · 32 kody)",
+        back: "← Powrót do generatora XML",
+        s1t: "Krok 1 · Uzbrój wpisywanie",
+        s1d: 'Przytrzymaj <kbd class="ps arm">➡️ D-pad Prawo</kbd> + wciśnij <kbd class="ps arm">R3</kbd> (okno ~6 sekund).',
+        s2t: "Krok 2 · Puść i kliknij 3 guziki",
+        s2d: "Puść oba przyciski, a następnie kliknij po kolei 3 guziki z wybranego kodu.",
+        s3t: "Krok 3 · Automatyczne wyłączenie",
+        s3d: "Kod wykona się natychmiast i tryb wpisywania sam się rozbroi.",
+        search: "Szukaj kodu lub pojazdu...",
+        spotHint: "Kliknij dowolny kod poniżej, aby przypiąć go tutaj podczas gry",
+      },
+    };
+
+    let lang = "en";
+    let activeCat = "all";
+    let focusedCheat = CHEATS.find(c => c.nameEn === "Full Health & Repair");
+
+    function kbdHtml(btn) {
+      const cls = btn === "△" ? "tri" : btn === "○" ? "cir" : btn === "□" ? "sq" : btn === "✕" ? "x" : "";
+      return `<kbd class="ps ${cls}">${btn}</kbd>`;
+    }
+
+    function render() {
+      const t = I18N[lang];
+      document.getElementById("t-title").textContent = t.title;
+      document.getElementById("t-sub").textContent = t.sub;
+      document.getElementById("t-back").textContent = t.back;
+      document.getElementById("s1-t").textContent = t.s1t;
+      document.getElementById("s1-d").innerHTML = t.s1d;
+      document.getElementById("s2-t").textContent = t.s2t;
+      document.getElementById("s2-d").textContent = t.s2d;
+      document.getElementById("s3-t").textContent = t.s3t;
+      document.getElementById("s3-d").textContent = t.s3d;
+      document.getElementById("search").placeholder = t.search;
+
+      // Spotlight
+      const sp = document.getElementById("spotlight");
+      const catMeta = CATS.find(c => c.id === focusedCheat.cat);
+      sp.innerHTML = `
+        <div>
+          <div class="spotlight-cat">${lang === "en" ? catMeta.en : catMeta.pl} · ${t.spotHint}</div>
+          <div class="spotlight-title">${lang === "en" ? focusedCheat.nameEn : focusedCheat.namePl}</div>
+        </div>
+        <div class="combo-row">
+          <kbd class="ps arm">➡️ + R3</kbd>
+          <span class="arrow">➜</span>
+          ${focusedCheat.seq.map(kbdHtml).join('<span class="arrow">→</span>')}
+        </div>
+      `;
+
+      // Filters
+      const fEl = document.getElementById("filters");
+      fEl.innerHTML = "";
+      for (const c of CATS) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = c.id === activeCat ? "active" : "";
+        b.textContent = lang === "en" ? c.en : c.pl;
+        b.onclick = () => { activeCat = c.id; render(); };
+        fEl.appendChild(b);
+      }
+
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const list = document.getElementById("list");
+      list.innerHTML = "";
+
+      for (const c of CATS.filter(x => x.id !== "all")) {
+        if (activeCat !== "all" && activeCat !== c.id) continue;
+        const items = CHEATS.filter(ch => ch.cat === c.id && (
+          !q || ch.nameEn.toLowerCase().includes(q) || ch.namePl.toLowerCase().includes(q)
+        ));
+        if (!items.length) continue;
+
+        const sec = document.createElement("section");
+        sec.className = "category";
+        const h = document.createElement("h2");
+        h.className = "cat-title";
+        h.textContent = lang === "en" ? c.en : c.pl;
+        sec.appendChild(h);
+
+        const grid = document.createElement("div");
+        grid.className = "grid";
+        for (const ch of items) {
+          const card = document.createElement("div");
+          card.className = "cheat-card" + (focusedCheat === ch ? " focused" : "");
+          card.onclick = () => { focusedCheat = ch; render(); };
+          card.innerHTML = `
+            <div class="cheat-name">${lang === "en" ? ch.nameEn : ch.namePl}</div>
+            <div class="combo-row">
+              <kbd class="ps arm">➡️ + R3</kbd>
+              <span class="arrow">➜</span>
+              ${ch.seq.map(kbdHtml).join('<span class="arrow">→</span>')}
+            </div>
+          `;
+          grid.appendChild(card);
+        }
+        sec.appendChild(grid);
+        list.appendChild(sec);
+      }
+    }
+
+    document.getElementById("btn-pl").onclick = () => {
+      lang = "pl";
+      document.getElementById("btn-pl").classList.add("active");
+      document.getElementById("btn-en").classList.remove("active");
+      render();
+    };
+    document.getElementById("btn-en").onclick = () => {
+      lang = "en";
+      document.getElementById("btn-en").classList.add("active");
+      document.getElementById("btn-pl").classList.remove("active");
+      render();
+    };
+    document.getElementById("search").addEventListener("input", render);
+    render();
+  </script>
+</body>
+</html>
