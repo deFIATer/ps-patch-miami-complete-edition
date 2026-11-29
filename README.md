@@ -1,4 +1,4 @@
-# ps-patch-miami-complete-edition (`v2.5`)
+# ps-patch-miami-complete-edition (`v3.0`)
 
 <p align="center">
   <strong>Complete merged XML patch pack for Grand Theft Auto VI (PS5) &mdash; PS Patch System</strong><br>
@@ -8,7 +8,7 @@
 - **Supported Title IDs:** `PPSA01547`, `PPSA29660`, `PPSA38500`
 - **Target ELF:** `eboot.bin`
 - **App Version:** `01.002.001` & `mask`
-- **Total Patches:** **28** (zero byte conflicts verified)
+- **Total Patches:** **40** (zero unexpected byte conflicts verified across 144 ranges)
 
 ---
 
@@ -16,7 +16,7 @@
 
 ### 📦 Installation (PS Patch System)
 
-1. Download **`PPSA38500.xml`** from the [v2.5 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.5) (or root of this repo).
+1. Download **`PPSA38500.xml`** from the [v3.0 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.0) (or root of this repo).
 2. Transfer it to your PS5 via FTP or USB file manager to:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
@@ -25,10 +25,15 @@
 4. Launch **Grand Theft Auto VI**.
 
 > [!WARNING]
-> **Avoid enabling conflicting patches at the same time:**
-> - Choose **only one** 60 FPS patch (`60 FPS` *or* `60 FPS Unlock`).
-> - Choose **only one** vignette patch (`No Vignette` *or* `Disable Vignette`).
-> - Choose **only one** internal resolution preset (`1080p`, `900p`, *or* `720p`).
+> **Avoid enabling conflicting (mutually exclusive) patches at the same time:**
+> - **FPS:** Choose **only one** (`60 FPS`, `40 FPS`, *or* `60 FPS Unlock`).
+> - **Resolution:** Choose **only one** (`1080p`, `720p`, *or* emporeoo's `1080p / 900p / 720p Internal Resolution`).
+> - **PS5 Pro Preset:** Choose **only one** (`PS5 Preset on PS5 Pro with TAA` *or* `PS5 preset on PS5 Pro with PSSR`).
+> - **Weather Fix:** Choose **only one** (`Weather fix` story-aware *or* `Weather fix Classic`).
+> - **Ultrawide:** Choose **only one** (`Ultrawide 21:9` *or* `Ultrawide 32:9`).
+> - **Vignette:** Choose **only one** (`No Vignette` *or* `Disable Vignette`).
+> - **ANZ Censorship:** Choose **only one** (`Uncensored` *or* `Remove Regional Censorship`).
+> - **First Person:** Choose **only one** (`First person` `R3 + D-pad Right` *or* `First Person Toggle (Triangle + Circle)`).
 
 ---
 
@@ -38,9 +43,10 @@
 
 | Feature | DualSense Combo | What it does |
 | --- | --- | --- |
-| **No clothing (Player)** | Hold <kbd>⬇️ D-pad Down</kbd> + <kbd>R3</kbd> | Toggles clothes **OFF / BACK ON** for Jason / Lucia |
+| **No clothing (Player)** | Hold <kbd>⬇️ D-pad Down</kbd> + <kbd>R3</kbd> | Toggles clothes **OFF / BACK ON** for Jason / Lucia *(updated ZiZc3 v2)* |
 | **No clothing (Nearby NPCs)** `v2.1` | Hold <kbd>⬅️ D-pad Left</kbd> + <kbd>R3</kbd> | Toggles clothes **OFF / BACK ON** for the **20 closest NPCs** (sorted by 3D distance within 25 m) |
-| **First Person Toggle** | <kbd>△</kbd> + <kbd>○</kbd> | Toggles first-person / third-person camera *(keep Touchpad bound to Map)* |
+| **First person (ZiZc3)** | <kbd>R3</kbd> + <kbd>➡️ D-pad Right</kbd> | Switches between first and third person *(note: shares R3+Right with Cheat Arming if both enabled)* |
+| **First Person Toggle (emporeoo)** | <kbd>△</kbd> + <kbd>○</kbd> | Toggles first-person / third-person camera *(keep Touchpad bound to Map)* |
 
 ---
 
@@ -117,25 +123,26 @@
 
 ---
 
-### 📋 All Included Patches (28 total)
+### 📋 All Included Patches (40 total)
 
-- **By @Criminal (`01.002.001`):** `60 FPS`, `PS5 Pro uses PS5 preset`
-- **By [ZiZc3](https://github.com/ZiZc3/VI-Patch/) (`01.002.001`):** `No Vignette`, `No depth of field`, `Skip intro logos`, `Weather fix`, `No clothing`, `Mandy replaces Lucia`
+- **By @Criminal & Raul (`01.002.001`):** `60 FPS`, `PS5 Preset on PS5 Pro with TAA`, `PS5 preset on PS5 Pro with PSSR`
+- **By [ZiZc3](https://github.com/ZiZc3/VI-Patch/) & contributors (`01.002.001`):** `40 FPS` *(with Criminal, HSgod)*, `1080p` & `720p` *(with HSgod)*, `No Vignette`, `No Dark Edges` *(by OverkillLabs3)*, `No depth of field`, `No lens flare`, `Skip intro logos`, `Close game fix` *(by [Eizovoid](https://github.com/Eizovoid/gta-vi-ps5-patches) — fixes `CE-108255-1`)*, `Weather fix` *(story-aware, with TaPiOn-, idarius)*, `Weather fix Classic`, `First person` *(relocated cave `0x0936ba00`)*, `No clothing` *(updated, relocated helper caves `0x09369000`/`0x09369100`)*, `Mandy replaces Lucia`, `Uncensored` *(AU/NZ)*, `Ultrawide 21:9` & `Ultrawide 32:9` *(with Kemerd)*
 - **By [emporeoo](https://github.com/emporeoo/miami) (`mask`):** `60 FPS Unlock`, `1080p / 900p / 720p Internal Resolution`, `First Person Toggle (Triangle + Circle)`, `Low Screen-Space Shadow Samples`, `Reduced Moving Traffic (75% Multiplier)`, `Disable Vignette`, `Low Local Shadows`, `Low Volumetric Lighting`
-- **By [exploitizm](https://github.com/exploitizm/GTA-6-Patches) (`01.002.001`):** `Remove Regional Censorship` *(clears ANZ NoDrugs C001 flag)*, `Autosave Every 5 Minutes` *(auto-triggers SARC0015 every 5m, retries every 30s if blocked; cave relocated to `0x0936a400` to avoid conflict with `Max Relationship`)*
+- **By [exploitizm](https://github.com/exploitizm/GTA-6-Patches) (`01.002.001`):** `Remove Regional Censorship` *(clears ANZ NoDrugs C001 flag)*, `Autosave Every 5 Minutes` *(auto-triggers SARC0015 every 5m, retries every 30s if blocked; cave relocated to `0x0936b900`)*
 - **By czupryneq / deFIATer (`01.002.001`):** `All Female NPCs Strippers (0x1366)` *(replaces all ambient street females with club stripper model `0x1366`; keeps story characters, males and animals untouched)*
 - **By deFIATer / GTA6-PS5-Web-Trainer (`01.002.001`):** `No clothing (Nearby NPCs)` (`v2.1`), `Unlimited Health`, `Unlimited Stamina`, `Infinite Ammo`, `Max Relationship`, `Max Criminal Profile`, `Classic GTA Cheat Codes (Button Sequences)` (`v2.3`)
 
 ### 📁 Repository Structure
-- `PPSA38500.xml` — Complete merged XML file with all 28 patches.
+- `PPSA38500.xml` — Complete merged XML file with all 40 patches.
 - `Criminal/Criminal_PPS.xml` — Original patches by @Criminal.
-- `ZiZc3/ZiZc3_PPS.xml` — Original patches by ZiZc3 (`v1.1`).
+- `ZiZc3/ZiZc3_PPS.xml` — Upstream patches by ZiZc3 (`VI-Patch`).
 - `emporeoo/emporeoo_PPS.xml` — Original patches by emporeoo.
 - `exploitizm/exploitizm_PPS.xml` — Original patches by exploitizm.
 
 ### 🙏 Credits
-- **ZiZc3** — https://github.com/ZiZc3/VI-Patch/
-- **@Criminal**
+- **ZiZc3** (and TaPiOn-, idarius, OverkillLabs3, HSgod, Kemerd) — https://github.com/ZiZc3/VI-Patch/
+- **@Criminal & Raul**
+- **Eizovoid** — https://github.com/Eizovoid/gta-vi-ps5-patches
 - **emporeoo** — https://github.com/emporeoo/miami
 - **exploitizm** — https://github.com/exploitizm/GTA-6-Patches
 - **illusionyy** — [ps-patch-system](https://github.com/illusionyy/ps-patch-system)
@@ -146,7 +153,7 @@
 
 ### 📦 Instalacja (PS Patch System)
 
-1. Pobierz plik **`PPSA38500.xml`** z [wydania v2.5](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v2.5) (lub głównego katalogu repozytorium).
+1. Pobierz plik **`PPSA38500.xml`** z [wydania v3.0](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.0) (lub głównego katalogu repozytorium).
 2. Skopiuj go na PS5 (przez FTP lub USB) do ścieżki:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
@@ -155,10 +162,15 @@
 4. Uruchom **Grand Theft Auto VI**.
 
 > [!WARNING]
-> **Nie włączaj jednocześnie kolidujących patchy:**
-> - Wybierz **tylko jeden** patch 60 FPS (`60 FPS` *albo* `60 FPS Unlock`).
-> - Wybierz **tylko jeden** patch na winietę (`No Vignette` *albo* `Disable Vignette`).
-> - Wybierz **tylko jeden** preset rozdzielczości (`1080p`, `900p` *albo* `720p`).
+> **Nie włączaj jednocześnie kolidujących (wykluczających się) patchy:**
+> - **FPS:** Wybierz **tylko jeden** (`60 FPS`, `40 FPS` *albo* `60 FPS Unlock`).
+> - **Rozdzielczość:** Wybierz **tylko jeden** (`1080p`, `720p` *albo* presety emporeoo `1080p / 900p / 720p`).
+> - **PS5 Pro Preset:** Wybierz **tylko jeden** (`PS5 Preset on PS5 Pro with TAA` *albo* `PS5 preset on PS5 Pro with PSSR`).
+> - **Weather fix:** Wybierz **tylko jeden** (`Weather fix` zgodny z fabułą *albo* `Weather fix Classic`).
+> - **Ultrawide:** Wybierz **tylko jeden** (`Ultrawide 21:9` *albo* `Ultrawide 32:9`).
+> - **Winieta:** Wybierz **tylko jeden** (`No Vignette` *albo* `Disable Vignette`).
+> - **Cenzura ANZ:** Wybierz **tylko jeden** (`Uncensored` *albo* `Remove Regional Censorship`).
+> - **Pierwsza osoba:** Wybierz **tylko jeden** (`First person` `R3 + Prawo` *albo* `First Person Toggle (Triangle + Circle)`).
 
 ---
 
@@ -168,9 +180,10 @@
 
 | Funkcja | Kombinacja DualSense | Działanie |
 | --- | --- | --- |
-| **Bez ubrań (Gracz)** | Przytrzymaj <kbd>⬇️ D-pad Dół</kbd> + <kbd>R3</kbd> | Przełącza ubrania **WYŁ / WŁ** (Jason / Lucia) |
+| **Bez ubrań (Gracz)** | Przytrzymaj <kbd>⬇️ D-pad Dół</kbd> + <kbd>R3</kbd> | Przełącza ubrania **WYŁ / WŁ** (Jason / Lucia) *(zaktualizowane ZiZc3 v2)* |
 | **Bez ubrań (Pobliscy NPC)** `v2.1` | Przytrzymaj <kbd>⬅️ D-pad Lewo</kbd> + <kbd>R3</kbd> | Przełącza ubrania **WYŁ / WŁ** dla **20 najbliższych NPC** (sortowane po dystansie 3D w promieniu 25 m) |
-| **Widok z pierwszej osoby** | <kbd>△</kbd> + <kbd>○</kbd> | Przełącza kamerę FPP / TPP *(zostaw Touchpad przypisany do Mapy)* |
+| **Pierwsza osoba (ZiZc3)** | <kbd>R3</kbd> + <kbd>➡️ D-pad Prawo</kbd> | Przełącza widok FPP / TPP *(uwaga: ten sam skrót co uzbrojenie kodów GTA)* |
+| **Widok z pierwszej osoby (emporeoo)** | <kbd>△</kbd> + <kbd>○</kbd> | Przełącza kamerę FPP / TPP *(zostaw Touchpad przypisany do Mapy)* |
 
 ---
 
@@ -247,11 +260,11 @@
 
 ---
 
-### 📋 Wszystkie zawarte patche (28 łącznie)
+### 📋 Wszystkie zawarte patche (40 łącznie)
 
-- **@Criminal (`01.002.001`):** `60 FPS`, `PS5 Pro uses PS5 preset`
-- **[ZiZc3](https://github.com/ZiZc3/VI-Patch/) (`01.002.001`):** `No Vignette`, `No depth of field`, `Skip intro logos`, `Weather fix`, `No clothing`, `Mandy replaces Lucia`
+- **@Criminal & Raul (`01.002.001`):** `60 FPS`, `PS5 Preset on PS5 Pro with TAA`, `PS5 preset on PS5 Pro with PSSR`
+- **[ZiZc3](https://github.com/ZiZc3/VI-Patch/) i współautorzy (`01.002.001`):** `40 FPS` *(z Criminal, HSgod)*, `1080p` & `720p` *(z HSgod)*, `No Vignette`, `No Dark Edges` *(OverkillLabs3)*, `No depth of field`, `No lens flare`, `Skip intro logos`, `Close game fix` *([Eizovoid](https://github.com/Eizovoid/gta-vi-ps5-patches) — naprawia `CE-108255-1`)*, `Weather fix` *(zgodny z fabułą, z TaPiOn-, idarius)*, `Weather fix Classic`, `First person` *(cave przeniesione pod `0x0936ba00`)*, `No clothing` *(zaktualizowany, cave pomocnicze `0x09369000`/`0x09369100`)*, `Mandy replaces Lucia`, `Uncensored` *(AU/NZ)*, `Ultrawide 21:9` & `Ultrawide 32:9` *(z Kemerd)*
 - **[emporeoo](https://github.com/emporeoo/miami) (`mask`):** `60 FPS Unlock`, `1080p / 900p / 720p Internal Resolution`, `First Person Toggle (Triangle + Circle)`, `Low Screen-Space Shadow Samples`, `Reduced Moving Traffic (75% Multiplier)`, `Disable Vignette`, `Low Local Shadows`, `Low Volumetric Lighting`
-- **[exploitizm](https://github.com/exploitizm/GTA-6-Patches) (`01.002.001`):** `Remove Regional Censorship` *(czyści flagę cenzury regionalnej NoDrugs C001 w wersji ANZ)*, `Autosave Every 5 Minutes` *(automatyczny zapis SARC0015 co 5 min, ponawia co 30 s gdy zablokowany; cave przeniesione pod `0x0936a400`, zero kolizji z `Max Relationship`)*
+- **[exploitizm](https://github.com/exploitizm/GTA-6-Patches) (`01.002.001`):** `Remove Regional Censorship` *(czyści flagę cenzury regionalnej NoDrugs C001 w wersji ANZ)*, `Autosave Every 5 Minutes` *(automatyczny zapis SARC0015 co 5 min, ponawia co 30 s gdy zablokowany; cave przeniesione pod `0x0936b900`)*
 - **czupryneq / deFIATer (`01.002.001`):** `All Female NPCs Strippers (0x1366)` *(zamienia wszystkie damskie modele ambientowe na ulicy w tancerkę klubową `0x1366`; nie rusza postaci fabularnych, mężczyzn ani zwierząt)*
 - **deFIATer / GTA6-PS5-Web-Trainer (`01.002.001`):** `No clothing (Nearby NPCs)` (`v2.1`), `Unlimited Health`, `Unlimited Stamina`, `Infinite Ammo`, `Max Relationship`, `Max Criminal Profile`, `Classic GTA Cheat Codes (Button Sequences)` (`v2.3`)
