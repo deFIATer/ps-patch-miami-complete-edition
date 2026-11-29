@@ -17,7 +17,11 @@
 
 ### 📦 Installation (PS Patch System)
 
-1. Download **`PPSA38500.xml`** from the [v3.1 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.1) (or root of this repo).
+> [!TIP]
+> **Recommended: Use the Interactive XML Generator!** 👉 **[https://defiater.github.io/ps-patch-miami-complete-edition/](https://defiater.github.io/ps-patch-miami-complete-edition/)**
+> Instead of enabling everything manually, pick only the patches you want on the site — it **automatically resolves mutually exclusive options**, checks for **0 byte conflicts**, warns about controller combo overlaps, and generates a clean custom `PPSA38500.xml` ready to copy to your PS5.
+
+1. Download your custom **`PPSA38500.xml`** from the **[XML Generator](https://defiater.github.io/ps-patch-miami-complete-edition/)** *(recommended)* or grab the full pack from the [v3.1 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.1).
 2. Transfer it to your PS5 via FTP or USB file manager to:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
@@ -52,6 +56,8 @@
 ---
 
 #### Classic GTA Cheat Codes (`v2.3`) — 3-Button Sequences
+
+> Interactive DualSense cheat sheet: **[https://defiater.github.io/ps-patch-miami-complete-edition/cheat-codes/](https://defiater.github.io/ps-patch-miami-complete-edition/cheat-codes/)**
 
 **How to enter a cheat code:**
 1. **Arm cheat input:** Hold <kbd>➡️ D-pad Right</kbd> + press <kbd>R3</kbd> *(opens a ~6-second input window)*.
@@ -154,7 +160,11 @@
 
 ### 📦 Instalacja (PS Patch System)
 
-1. Pobierz plik **`PPSA38500.xml`** z [wydania v3.1](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.1) (lub głównego katalogu repozytorium).
+> [!TIP]
+> **Zalecane: Skorzystaj z interaktywnego generatora XML!** 👉 **[https://defiater.github.io/ps-patch-miami-complete-edition/](https://defiater.github.io/ps-patch-miami-complete-edition/)**
+> Zamiast ręcznie pilnować konfliktów w dużym pliku, wyklikaj na stronie dokładnie te patche, które chcesz mieć — generator **automatycznie rozwiązuje wykluczające się opcje**, sprawdza **0 konfliktów bajtów**, ostrzega o nakładających się skrótach na padzie i generuje gotowy `PPSA38500.xml` pod PS5.
+
+1. Pobierz spersonalizowany plik **`PPSA38500.xml`** z **[Generatora XML](https://defiater.github.io/ps-patch-miami-complete-edition/)** *(zalecane)* albo pełną paczkę z [wydania v3.1](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.1).
 2. Skopiuj go na PS5 (przez FTP lub USB) do ścieżki:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
@@ -189,6 +199,8 @@
 ---
 
 #### Klasyczne kody GTA (`v2.3`) — sekwencje 3 guzików
+
+> Interaktywna ściągawka na pada DualSense: **[https://defiater.github.io/ps-patch-miami-complete-edition/cheat-codes/](https://defiater.github.io/ps-patch-miami-complete-edition/cheat-codes/)**
 
 **Jak wpisać kod w grze:**
 1. **Uzbrój wpisywanie kodu:** Przytrzymaj <kbd>➡️ D-pad Prawo</kbd> + wciśnij <kbd>R3</kbd> *(otwiera okno na ~6 sekund)*.
