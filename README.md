@@ -5,9 +5,9 @@
   <a href="#-english">🇬🇧 English</a> &nbsp;&middot;&nbsp; <a href="#-polski">🇵🇱 Polski</a>
 </p>
 
-- **Supported Title IDs:** `PPSA01547`, `PPSA29660`, `PPSA38500`
+- **Supported Title ID:** `PPSA38500`
 - **Target ELF:** `eboot.bin`
-- **App Version:** `01.002.001` & `mask`
+- **App Version:** `01.002.001`
 - **Total Patches:** **40** (zero unexpected byte conflicts verified across 144 ranges)
 
 ---

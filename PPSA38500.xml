@@ -10,8 +10,6 @@
 -->
 <Patch>
   <TitleID>
-    <ID>PPSA01547</ID>
-    <ID>PPSA29660</ID>
     <ID>PPSA38500</ID>
   </TitleID>
   <Metadata Title="Grand Theft Auto VI" Name="60 FPS" Note="Removes the 30 fps cap. Needs a 120 Hz screen and 120 Hz forced on in PS Patch System settings." Author="Criminal" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
