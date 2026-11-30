@@ -1,4 +1,4 @@
-# ps-patch-miami-complete-edition (`v3.1`)
+# ps-patch-miami-complete-edition (`v3.2`)
 
 <p align="center">
   <strong>Complete merged XML patch pack for Grand Theft Auto VI (PS5) &mdash; PS Patch System</strong><br>
@@ -7,7 +7,7 @@
 
 - **Supported Title ID:** `PPSA38500`
 - **Target ELF:** `eboot.bin`
-- **App Version:** `01.002.001`
+- **App Version:** `mask` *(supports **`01.002.001`** & **`01.002.002` Ultimate**)*
 - **Total Patches:** **40** (zero unexpected byte conflicts verified across 144 ranges)
 - **Interactive XML Generator:** 👉 **[Open Custom PPSA38500.xml Generator](https://defiater.github.io/ps-patch-miami-complete-edition/)** *(pick patches, auto-resolve conflicts, download `PPSA38500.xml`)*
 
@@ -21,7 +21,7 @@
 > **Recommended: Use the Interactive XML Generator!** 👉 **[https://defiater.github.io/ps-patch-miami-complete-edition/](https://defiater.github.io/ps-patch-miami-complete-edition/)**
 > Instead of enabling everything manually, pick only the patches you want on the site — it **automatically resolves mutually exclusive options**, checks for **0 byte conflicts**, warns about controller combo overlaps, and generates a clean custom `PPSA38500.xml` ready to copy to your PS5.
 
-1. Download your custom **`PPSA38500.xml`** from the **[XML Generator](https://defiater.github.io/ps-patch-miami-complete-edition/)** *(recommended)* or grab the full pack from the [v3.1 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.1).
+1. Download your custom **`PPSA38500.xml`** from the **[XML Generator](https://defiater.github.io/ps-patch-miami-complete-edition/)** *(recommended)* or grab the full pack from the [v3.2 Release](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.2).
 2. Transfer it to your PS5 via FTP or USB file manager to:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
@@ -164,7 +164,7 @@
 > **Zalecane: Skorzystaj z interaktywnego generatora XML!** 👉 **[https://defiater.github.io/ps-patch-miami-complete-edition/](https://defiater.github.io/ps-patch-miami-complete-edition/)**
 > Zamiast ręcznie pilnować konfliktów w dużym pliku, wyklikaj na stronie dokładnie te patche, które chcesz mieć — generator **automatycznie rozwiązuje wykluczające się opcje**, sprawdza **0 konfliktów bajtów**, ostrzega o nakładających się skrótach na padzie i generuje gotowy `PPSA38500.xml` pod PS5.
 
-1. Pobierz spersonalizowany plik **`PPSA38500.xml`** z **[Generatora XML](https://defiater.github.io/ps-patch-miami-complete-edition/)** *(zalecane)* albo pełną paczkę z [wydania v3.1](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.1).
+1. Pobierz spersonalizowany plik **`PPSA38500.xml`** z **[Generatora XML](https://defiater.github.io/ps-patch-miami-complete-edition/)** *(zalecane)* albo pełną paczkę z [wydania v3.2](https://github.com/deFIATer/ps-patch-miami-complete-edition/releases/tag/v3.2). *(Wszystkie patche używają `AppVer="mask"`, dzięki czemu działają zarówno na **`01.002.001`**, jak i **`01.002.002` Ultimate**.)*
 2. Skopiuj go na PS5 (przez FTP lub USB) do ścieżki:
    ```text
    /data/user/patches/xml_prospero/PPSA38500.xml
