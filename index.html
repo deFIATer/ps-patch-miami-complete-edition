@@ -184,20 +184,54 @@
 
   <script>
     const MUTEX_GROUPS = [
-      { id: "fps", labelPl: "FPS (wybierz 1)", labelEn: "FPS (choose 1)", names: ["60 FPS", "40 FPS", "60 FPS Unlock"] },
-      { id: "res", labelPl: "Rozdzielczość (wybierz 1)", labelEn: "Resolution (choose 1)", names: ["1080p", "720p", "1080p Internal Resolution", "900p Internal Resolution", "720p Internal Resolution"] },
+      { id: "fps", labelPl: "FPS / Preset (wybierz 1)", labelEn: "FPS / Preset (choose 1)", names: [
+        "60 FPS", "40 FPS", "Unlock FPS", "60 FPS Unlock",
+        "EizoVoid | PS5 Fat / Slim | 60 FPS target | 768x432 internal to 1080p",
+        "HSgod v1.21 | PS5 Fat / Slim | 60 FPS | Balanced",
+        "HSgod v1.21 | PS5 Fat / Slim | 60 FPS | Balanced (1080p output)",
+        "HSgod v1.21 | PS5 Fat / Slim | 40 FPS | Active 120 Hz",
+        "HSgod v1.21 | PS5 Fat / Slim | 30 FPS | 60 Hz TV",
+        "HSgod v1.21 | PS5 Fat / Slim | 60 FPS | 1440p monitor",
+        "HSgod v1.21 | PS5 Pro | 60 FPS | Balanced",
+        "HSgod v1.21 | PS5 Pro | 40 FPS | Active 120 Hz",
+        "HSgod v1.21 | PS5 Pro | 60 FPS | Half-res RT",
+      ] },
+      { id: "res", labelPl: "Rozdzielczość (wybierz 1)", labelEn: "Resolution (choose 1)", names: [
+        "1080p", "720p", "1080p Internal Resolution", "900p Internal Resolution", "720p Internal Resolution",
+        "EizoVoid | PS5 Fat / Slim | 60 FPS target | 768x432 internal to 1080p",
+        "HSgod v1.21 | PS5 Fat / Slim | 60 FPS | Balanced",
+        "HSgod v1.21 | PS5 Fat / Slim | 60 FPS | Balanced (1080p output)",
+        "HSgod v1.21 | PS5 Fat / Slim | 40 FPS | Active 120 Hz",
+        "HSgod v1.21 | PS5 Fat / Slim | 30 FPS | 60 Hz TV",
+        "HSgod v1.21 | PS5 Pro | 60 FPS | Balanced",
+        "HSgod v1.21 | PS5 Pro | 40 FPS | Active 120 Hz",
+        "HSgod v1.21 | PS5 Pro | 60 FPS | Half-res RT",
+      ] },
       { id: "pro", labelPl: "PS5 Pro Preset (wybierz 1)", labelEn: "PS5 Pro Preset (choose 1)", names: ["PS5 Preset on PS5 Pro with TAA", "PS5 preset on PS5 Pro with PSSR"] },
+      { id: "shadows", labelPl: "Cienie HSgod (wybierz 1)", labelEn: "HSgod Shadows (choose 1)", names: ["HSgod v1.21 | Shadows | Level 1", "HSgod v1.21 | Shadows | Level 2", "HSgod v1.21 | Shadows | Level 3"] },
+      { id: "drawdist", labelPl: "Draw Distance (wybierz 1)", labelEn: "Draw Distance (choose 1)", names: ["HSgod v1.21 | Draw distance | 75%", "HSgod v1.21 | Draw distance | 80%"] },
       { id: "weather", labelPl: "Pogoda (wybierz 1)", labelEn: "Weather (choose 1)", names: ["Weather fix", "Weather fix Classic"] },
       { id: "uw", labelPl: "Ultrawide (wybierz 1)", labelEn: "Ultrawide (choose 1)", names: ["Ultrawide 21:9", "Ultrawide 32:9"] },
       { id: "vig", labelPl: "Winieta (wybierz 1)", labelEn: "Vignette (choose 1)", names: ["No Vignette", "Disable Vignette"] },
+      { id: "mb", labelPl: "Motion Blur (wybierz 1)", labelEn: "Motion Blur (choose 1)", names: ["No Motion Blur", "HSgod v1.21 | Motion blur off"] },
       { id: "censor", labelPl: "Cenzura ANZ (wybierz 1)", labelEn: "ANZ Censorship (choose 1)", names: ["Remove Regional Censorship", "Uncensored"] },
       { id: "fpp", labelPl: "Pierwsza osoba (wybierz 1)", labelEn: "First Person (choose 1)", names: ["First person", "First Person Toggle (Triangle + Circle)"] },
+      { id: "lucia", labelPl: "Model Lucii (wybierz 1)", labelEn: "Lucia Swap (choose 1)", names: ["Mandy replaces Lucia", "Vicky replaces Lucia"] },
     ];
 
     const CATEGORY_RULES = [
-      { id: "perf", pl: "⚡ Wydajność i Rozdzielczość", en: "⚡ Performance & Resolution", match: n => ["60 FPS","40 FPS","60 FPS Unlock","1080p","720p","1080p Internal Resolution","900p Internal Resolution","720p Internal Resolution","PS5 Preset on PS5 Pro with TAA","PS5 preset on PS5 Pro with PSSR","Low Screen-Space Shadow Samples","Low Local Shadows","Low Volumetric Lighting","Reduced Moving Traffic (75% Multiplier)"].includes(n) },
-      { id: "vis", pl: "🎨 Kamera, Obraz i Świat", en: "🎨 Camera, Visuals & World", match: n => ["No Vignette","Disable Vignette","No Dark Edges","No depth of field","No lens flare","Ultrawide 21:9","Ultrawide 32:9","First person","First Person Toggle (Triangle + Circle)","Weather fix","Weather fix Classic"].includes(n) },
-      { id: "fix", pl: "🛠️ Poprawki Systemowe i Regionalne", en: "🛠️ System & Regional Fixes", match: n => ["Skip intro logos","Close game fix","Autosave Every 5 Minutes","Remove Regional Censorship","Uncensored"].includes(n) },
+      { id: "perf", pl: "⚡ Wydajność, Presety FPS i Rozdzielczość", en: "⚡ Performance, FPS Presets & Resolution", match: n => (
+        n.startsWith("HSgod v1.21 |") ||
+        n.startsWith("EizoVoid |") ||
+        [
+          "60 FPS","40 FPS","Unlock FPS","60 FPS Unlock","In-game FPS counter (R1 + R3 to show or hide)",
+          "1080p","720p","1080p Internal Resolution","900p Internal Resolution","720p Internal Resolution",
+          "PS5 Preset on PS5 Pro with TAA","PS5 preset on PS5 Pro with PSSR",
+          "Low Screen-Space Shadow Samples","Low Local Shadows","Low Volumetric Lighting","Reduced Moving Traffic (75% Multiplier)"
+        ].includes(n)
+      ) },
+      { id: "vis", pl: "🎨 Kamera, Obraz i Świat", en: "🎨 Camera, Visuals & World", match: n => ["Freecam","No Vignette","Disable Vignette","No Dark Edges","No Motion Blur","No Bloom","No depth of field","No lens flare","Ultrawide 21:9","Ultrawide 32:9","First person","First Person Toggle (Triangle + Circle)","Weather fix","Weather fix Classic"].includes(n) },
+      { id: "fix", pl: "🛠️ Poprawki Systemowe i Regionalne", en: "🛠️ System & Regional Fixes", match: n => ["Skip intro logos","Close game fix","Close Game error fix","Autosave Every 5 Minutes","Remove Regional Censorship","Uncensored"].includes(n) },
       { id: "fun", pl: "🎮 Cheaty, NPC i Rozrywka", en: "🎮 Cheats, NPCs & Fun", match: n => true },
     ];
 
@@ -222,6 +256,7 @@
         cheatsHint: "💡 Wskazówka: Zamiast stałego patcha możesz użyć „Classic GTA Cheat Codes” i aktywować kody padem w razie potrzeby.",
         cheatsLink: "🎮 Otwórz interaktywną ściągawkę kodów (/cheat-codes) →",
         fppCheatWarn: "⚠️ Masz włączone „First person (ZiZc3)” (R3 + Prawo) oraz „Classic GTA Cheat Codes” (Prawo + R3) — ten sam skrót na padzie! Zalecane: przełącz na „First Person Toggle (Triangle + Circle)” (emporeoo).",
+        freecamNpcWarn: "⚠️ Masz włączone „Freecam” (R3 + Lewo) oraz „No clothing (Nearby NPCs)” (Lewo + R3) — ten sam skrót na padzie (oba zadziałają jednocześnie na to samo wciśnięcie)!",
         mutexReplaced: (a, b) => `ℹ️ Odznaczono „${a}”, ponieważ koliduje z „${b}” w tej samej grupie.`,
         loadErr: "Nie udało się automatycznie pobrać ./PPSA38500.xml (otwórz przez GitHub Pages / HTTP lub użyj przycisku „Wczytaj lokalny XML”).",
       },
@@ -245,6 +280,7 @@
         cheatsHint: "💡 Tip: Prefer on-demand cheats via controller? Use “Classic GTA Cheat Codes” instead.",
         cheatsLink: "🎮 Open Interactive Cheat Codes Sheet (/cheat-codes) →",
         fppCheatWarn: "⚠️ Both “First person (ZiZc3)” (R3 + Right) and “Classic GTA Cheat Codes” (Right + R3) are enabled and share the same pad combo! Recommended: switch to “First Person Toggle (Triangle + Circle)” (emporeoo).",
+        freecamNpcWarn: "⚠️ Both “Freecam” (R3 + Left) and “No clothing (Nearby NPCs)” (Left + R3) are enabled and share the same pad combo (both will trigger together on that button press)!",
         mutexReplaced: (a, b) => `ℹ️ Deselected “${a}” because it is mutually exclusive with “${b}”.`,
         loadErr: "Could not auto-fetch ./PPSA38500.xml (serve via GitHub Pages / HTTP or use “Load Local XML”).",
       },
@@ -256,8 +292,8 @@
     const selected = new Set();
     let infoNote = "";
 
-    function getMutexGroup(name) {
-      return MUTEX_GROUPS.find(g => g.names.includes(name)) || null;
+    function getMutexGroups(name) {
+      return MUTEX_GROUPS.filter(g => g.names.includes(name));
     }
 
     function parseXmlText(xmlText, sourceLabel = "PPSA38500.xml") {
@@ -274,13 +310,17 @@
         const ranges = [];
         node.querySelectorAll("PatchList > Line").forEach(line => {
           const type = line.getAttribute("Type");
-          const val = line.getAttribute("Value") || "";
+          const rawVal = (line.getAttribute("Value") || "").replace(/^0x/i, "").toLowerCase();
           if (type === "bytes") {
             const addr = parseInt(line.getAttribute("Address"), 16);
-            ranges.push([addr, addr + Math.floor(val.length / 2)]);
+            ranges.push({ a: addr, b: addr + Math.floor(rawVal.length / 2), hex: rawVal });
+          } else if (type === "byte") {
+            const addr = parseInt(line.getAttribute("Address"), 16);
+            const byteHex = rawVal.padStart(2, "0").slice(-2);
+            ranges.push({ a: addr, b: addr + 1, hex: byteHex });
           } else if (type === "mask" && line.getAttribute("Offset")) {
             const addr = parseInt(line.getAttribute("Offset"), 16);
-            ranges.push([addr, addr + Math.floor(val.length / 2)]);
+            ranges.push({ a: addr, b: addr + Math.floor(rawVal.length / 2), hex: rawVal });
           }
         });
         return {
@@ -291,7 +331,7 @@
           appVer: node.getAttribute("AppVer") || "01.002.001",
           rawXml: new XMLSerializer().serializeToString(node),
           ranges,
-          mutex: getMutexGroup(name),
+          mutexes: getMutexGroups(name),
         };
       });
 
@@ -306,10 +346,16 @@
       const hits = [];
       for (let i = 0; i < active.length; i++) {
         for (let j = i + 1; j < active.length; j++) {
-          for (const [a1, b1] of active[i].ranges) {
-            for (const [a2, b2] of active[j].ranges) {
-              if (Math.max(a1, a2) < Math.min(b1, b2)) {
-                hits.push(`${active[i].name} ↔ ${active[j].name} (0x${Math.max(a1, a2).toString(16)})`);
+          for (const r1 of active[i].ranges) {
+            for (const r2 of active[j].ranges) {
+              const s = Math.max(r1.a, r2.a);
+              const e = Math.min(r1.b, r2.b);
+              if (s < e) {
+                const sub1 = r1.hex.slice((s - r1.a) * 2, (e - r1.a) * 2);
+                const sub2 = r2.hex.slice((s - r2.a) * 2, (e - r2.a) * 2);
+                if (sub1 !== sub2) {
+                  hits.push(`${active[i].name} ↔ ${active[j].name} (0x${s.toString(16)})`);
+                }
               }
             }
           }
@@ -342,14 +388,18 @@
       if (selected.has(name)) {
         selected.delete(name);
       } else {
-        const grp = getMutexGroup(name);
-        if (grp) {
+        const grps = getMutexGroups(name);
+        const removed = [];
+        for (const grp of grps) {
           for (const other of grp.names) {
             if (other !== name && selected.has(other)) {
               selected.delete(other);
-              infoNote = t.mutexReplaced(other, name);
+              removed.push(other);
             }
           }
+        }
+        if (removed.length > 0) {
+          infoNote = t.mutexReplaced(removed.join(", "), name);
         }
         selected.add(name);
       }
@@ -369,6 +419,7 @@
         "No clothing (Nearby NPCs)",
         "First Person Toggle (Triangle + Circle)",
         "Classic GTA Cheat Codes (Button Sequences)",
+        "Keep cheatsactive off when entering cheat codes. lets u AutoSave mission",
         "Autosave Every 5 Minutes",
         "All Female NPCs Strippers (0x1366)",
       ].forEach(n => { if (patches.some(p => p.name === n)) selected.add(n); });
@@ -450,6 +501,12 @@
         d.textContent = t.fppCheatWarn;
         alertsEl.appendChild(d);
       }
+      if (selected.has("Freecam") && selected.has("No clothing (Nearby NPCs)")) {
+        const d = document.createElement("div");
+        d.className = "alert";
+        d.textContent = t.freecamNpcWarn;
+        alertsEl.appendChild(d);
+      }
       if (collisions.length > 0) {
         const d = document.createElement("div");
         d.className = "alert err";
@@ -504,11 +561,13 @@
             nsfw.textContent = "🔞 +18";
             badgesWrap.appendChild(nsfw);
           }
-          if (p.mutex) {
-            const pill = document.createElement("span");
-            pill.className = "pill mutex";
-            pill.textContent = lang === "pl" ? p.mutex.labelPl : p.mutex.labelEn;
-            badgesWrap.appendChild(pill);
+          if (p.mutexes && p.mutexes.length) {
+            for (const mtx of p.mutexes) {
+              const pill = document.createElement("span");
+              pill.className = "pill mutex";
+              pill.textContent = lang === "pl" ? mtx.labelPl : mtx.labelEn;
+              badgesWrap.appendChild(pill);
+            }
           }
           if (badgesWrap.childNodes.length) head.appendChild(badgesWrap);
 
